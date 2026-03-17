@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Status Points & Damage — Realms of Legacy</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<header id="topbar">
+  <button id="menu-btn" aria-label="Toggle navigation">
+    <span></span><span></span><span></span>
+  </button>
+  <a href="index.html" id="site-title">Realms of Legacy</a>
+  <form id="search-form" role="search">
+    <input id="search-input" type="search" placeholder="Search rules…" autocomplete="off" aria-label="Search">
+    <button id="search-btn" type="submit" aria-label="Search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+      </svg>
+    </button>
+  </form>
+</header>
+
+<nav id="sidenav">
+  <ul>
+    <li class="nav-group-label">How to Play</li>
+    <li><a href="the-dice.html">The Dice</a></li>
+<li><a href="dice-pool-and-checks.html">Dice Pool & Checks</a></li>
+<li><a href="degrees-and-dynamic.html">Degrees of Success & Dynamic Checks</a></li>
+<li><a href="invoking-and-opposing.html">Invoking, Opposing & Assisting</a></li>
+<li><a href="group-saves-pushing.html">Group Checks, Saves & Pushing</a></li>
+<li><a href="status-and-damage.html">Status Points & Damage</a></li>
+<li><a href="sorcery-and-spells.html">Sorcery & Spells</a></li>
+<li><a href="impairment-wounds-traumas.html">Impairment, Wounds & Traumas</a></li>
+<li><a href="wound-trauma-tables.html">Wound & Trauma Tables</a></li>
+<li><a href="recovery-and-resting.html">Recovery & Resting</a></li>
+<li><a href="tactical-combat.html">Tactical Combat</a></li>
+<li><a href="freeform-roleplay.html">Freeform Roleplay</a></li>
+<li><a href="veilstrider-conflict.html">Veilstrider Conflict</a></li>
+<li><a href="travel-and-exploration.html">Travel & Exploration</a></li>
+<li><a href="senses-and-movement.html">Senses & Movement</a></li>
+<li><a href="size-and-environment.html">Size & Environment</a></li>
+<li><a href="inventory.html">Inventory</a></li>
+<li><a href="conditions.html">Conditions</a></li>
+<li><a href="diseases-and-curses.html">Diseases & Curses</a></li>
+<li><a href="npcs.html">NPCs</a></li>
+<li><a href="golden-rules.html">Golden Rules & Example of Play</a></li>
+
+    <li class="nav-group-label">PC Creation</li>
+    <li><a href="terminology.html">Terminology</a></li>
+<li><a href="attributes-and-skills.html">Attributes & Skills Defined</a></li>
+<li><a href="substituting-skills.html">Substituting Skills</a></li>
+<li><a href="character-sheet.html">Player Character Sheet</a></li>
+<li><a href="character-creation.html">Character Creation Step-by-Step</a></li>
+<li><a href="example-character.html">Example Character</a></li>
+<li><a href="leveling-up.html">Leveling Up</a></li>
+
+    <li class="nav-group-label">Lineages</li>
+    <li><a href="lineages.html">Lineages — Overview</a></li>
+<li><a href="lineage-abysian.html">Lineage: Abysian</a></li>
+<li><a href="lineage-dryvorn.html">Lineage: Dryvorn</a></li>
+<li><a href="lineage-fueglins.html">Lineage: Fueglins</a></li>
+<li><a href="lineage-guodons.html">Lineage: Guodons</a></li>
+<li><a href="lineage-humans.html">Lineage: Humans</a></li>
+<li><a href="lineage-ocotos.html">Lineage: Ocotos</a></li>
+<li><a href="lineage-pridae.html">Lineage: Pridae</a></li>
+<li><a href="lineage-sylvaniks.html">Lineage: Sylvaniks</a></li>
+<li><a href="lineage-armorai.html">Lineage: Armorai</a></li>
+<li><a href="lineage-darkaen.html">Lineage: Darkaen</a></li>
+<li><a href="lineage-ozonian.html">Lineage: Ozonian</a></li>
+<li><a href="lineage-undead.html">Lineage: Undead</a></li>
+
+  </ul>
+</nav>
+<div id="nav-overlay"></div>
+
+<main id="content">
+<h2>Status Points & Damage</h2>
+<h3 id="status-points">Status Points</h3>
+<p>Each creature generally has three types of Status Points to determine their physical and mental state. These Status Points are as follows:</p>
+<ul>
+  <li><strong>Health Points (HP)</strong> measure physical health and well-being.</li>
+</ul>
+<ul>
+  <li><strong>Mental Points (MP)</strong> measure mental health and sanity.</li>
+</ul>
+<ul>
+  <li><strong>Defense Points (DP)</strong> measure physical defense, armor, reflexes, and natural fortitude.</li>
+</ul>
+<p>A creature that has their current HP reduced to half their max HP or less is considered <strong>Bloodied</strong>. Some actions have different effects on a <a href="conditions.html#bloodied" class="term-link">Bloodied</a> character.</p>
+<p><strong>Temporary Status Points</strong> (Temp HP, Temp MP, and Temp DP) can be gained through Spells and other effects and do not have a max value.</p>
+<ul>
+  <li>Temporary Status Points cannot be healed, repaired, or replenished.</li>
+</ul>
+<ul>
+  <li>Temporary Status Points from two or more different sources do not stack. If you would gain Temporary Status Points and you already have some, you either replace all current Temporary Status Points with the new amount (if the amount you would gain is more than the amount you currently have) or you do not gain the new Temporary Status Points.</li>
+</ul>
+<h3 id="taking-damage">Taking Damage</h3>
+<p>Creatures can take two different types of damage, which reduce specific Status Points.</p>
+<p><strong>Physical damage</strong> reduces DP first. If the damage reduces DP to 0, any leftover damage carries over to HP. The physical damage types are <strong>Blunt, Slash, Pierce, Frost, Fire, Electric, Acid, Necrotic, Radiant, and Force. </strong></p>
+<p><strong>Mental damage</strong> ignores DP and directly reduces MP. The mental damage types are <strong>Psychic and Fear.</strong></p>
+<h3 id="resistance-vulnerability-and-immunity">Resistance, Vulnerability, and Immunity</h3>
+<p>Creatures can be more resistant or more vulnerable to certain types of damage.</p>
+<ul>
+  <li>A creature's HP, MP, and DP each have their own separate resistances, immunities, and vulnerabilities.</li>
+</ul>
+<ul>
+  <li>Creatures with resistance take half damage from that damage type (minimum of 1) to the associated Status Points.</li>
+</ul>
+<ul>
+  <li>Creatures who are vulnerable take double the damage from that damage type to the associated Status Points.</li>
+</ul>
+<ul>
+  <li>Creatures with immunity ignore all damage of that type to the associated Status Points.</li>
+</ul>
+<ul>
+  <li>If a creature has both a vulnerability and a resistance to a specific damage type, they take damage as normal. If they also have immunity, they take no damage.</li>
+</ul>
+<h4 id="other-damage-reductions">Other Damage Reductions</h4>
+<p>Some effects allow for a <a href="group-saves-pushing.html#skill-saves" class="term-link">Skill save</a> to reduce damage. Some abilities and Spells reduce damage taken by a flat amount.</p>
+<ul>
+  <li>Flat-damage reduction cannot reduce damage below 1.</li>
+</ul>
+<ul>
+  <li>If a creature takes more than one flat-damage type at once, they choose the order in which they receive them.</li>
+</ul>
+<p>When a creature has multiple means of damage reduction, they apply them in this order:</p>
+<ol>
+  <li>Applying flat damage reduction</li>
+</ol>
+<ol>
+  <li>Effects that halve or quarter damage</li>
+</ol>
+<ol>
+  <li>Applying resistances and vulnerabilities</li>
+</ol>
+<div class="note">Fabrizio gets caught in an explosion that deals 6 Pierce and 6 Fire damage, but his HP is resistant to Fire damage. Fabrizio has 6 DP and chooses to absorb the Pierce damage first. The DP absorbs all the Pierce damage. The remaining 6 Fire damage is halved against his HP, rounded down. So, Fabrizio's HP only takes 3 Fire damage.</div>
+
+<nav class="page-nav">
+<a href="group-saves-pushing.html">← Group Checks, Saves & Pushing</a>
+<a href="sorcery-and-spells.html">Sorcery & Spells →</a>
+</nav>
+</main>
+<script src="site.js"></script>
+</body>
+</html>

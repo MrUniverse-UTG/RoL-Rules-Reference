@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Attributes & Skills Defined — Realms of Legacy</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<header id="topbar">
+  <button id="menu-btn" aria-label="Toggle navigation">
+    <span></span><span></span><span></span>
+  </button>
+  <a href="index.html" id="site-title">Realms of Legacy</a>
+  <form id="search-form" role="search">
+    <input id="search-input" type="search" placeholder="Search rules…" autocomplete="off" aria-label="Search">
+    <button id="search-btn" type="submit" aria-label="Search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+      </svg>
+    </button>
+  </form>
+</header>
+<nav id="sidenav">
+  <ul>
+    <li class="nav-group-label">How to Play</li>
+    <li><a href="the-dice.html">The Dice</a></li>
+<li><a href="dice-pool-and-checks.html">Dice Pool & Checks</a></li>
+<li><a href="degrees-and-dynamic.html">Degrees of Success & Dynamic Checks</a></li>
+<li><a href="invoking-and-opposing.html">Invoking, Opposing & Assisting</a></li>
+<li><a href="group-saves-pushing.html">Group Checks, Saves & Pushing</a></li>
+<li><a href="status-and-damage.html">Status Points & Damage</a></li>
+<li><a href="sorcery-and-spells.html">Sorcery & Spells</a></li>
+<li><a href="impairment-wounds-traumas.html">Impairment, Wounds & Traumas</a></li>
+<li><a href="wound-trauma-tables.html">Wound & Trauma Tables</a></li>
+<li><a href="recovery-and-resting.html">Recovery & Resting</a></li>
+<li><a href="tactical-combat.html">Tactical Combat</a></li>
+<li><a href="freeform-roleplay.html">Freeform Roleplay</a></li>
+<li><a href="veilstrider-conflict.html">Veilstrider Conflict</a></li>
+<li><a href="travel-and-exploration.html">Travel & Exploration</a></li>
+<li><a href="senses-and-movement.html">Senses & Movement</a></li>
+<li><a href="size-and-environment.html">Size & Environment</a></li>
+<li><a href="inventory.html">Inventory</a></li>
+<li><a href="conditions.html">Conditions</a></li>
+<li><a href="diseases-and-curses.html">Diseases & Curses</a></li>
+<li><a href="npcs.html">NPCs</a></li>
+<li><a href="golden-rules.html">Golden Rules & Example of Play</a></li>
+
+    <li class="nav-group-label">PC Creation</li>
+    <li><a href="terminology.html">Terminology</a></li>
+<li><a href="attributes-and-skills.html">Attributes & Skills Defined</a></li>
+<li><a href="substituting-skills.html">Substituting Skills</a></li>
+<li><a href="character-sheet.html">Player Character Sheet</a></li>
+<li><a href="character-creation.html">Character Creation Step-by-Step</a></li>
+<li><a href="example-character.html">Example Character</a></li>
+<li><a href="leveling-up.html">Leveling Up</a></li>
+
+    <li class="nav-group-label">Lineages</li>
+    <li><a href="lineages.html">Lineages — Overview</a></li>
+<li><a href="lineage-abysian.html">Lineage: Abysian</a></li>
+<li><a href="lineage-dryvorn.html">Lineage: Dryvorn</a></li>
+<li><a href="lineage-fueglins.html">Lineage: Fueglins</a></li>
+<li><a href="lineage-guodons.html">Lineage: Guodons</a></li>
+<li><a href="lineage-humans.html">Lineage: Humans</a></li>
+<li><a href="lineage-ocotos.html">Lineage: Ocotos</a></li>
+<li><a href="lineage-pridae.html">Lineage: Pridae</a></li>
+<li><a href="lineage-sylvaniks.html">Lineage: Sylvaniks</a></li>
+<li><a href="lineage-armorai.html">Lineage: Armorai</a></li>
+<li><a href="lineage-darkaen.html">Lineage: Darkaen</a></li>
+<li><a href="lineage-ozonian.html">Lineage: Ozonian</a></li>
+<li><a href="lineage-undead.html">Lineage: Undead</a></li>
+
+  </ul>
+</nav>
+<div id="nav-overlay"></div>
+
+<main id="content">
+<h2>Attributes & Skills Defined</h2>
+<h3 id="attributesskills-defined">Attributes/Skills Defined</h3>
+<p>Your character's abilities are measured through the four Attributes: <a href="#strength" class="term-link">Strength</a>, <a href="#agility" class="term-link">Agility</a>, <a href="#wits" class="term-link">Wits</a>, and <a href="#empathy" class="term-link">Empathy</a>. Each Attribute has its own Rank. An Attribute's Rank starts at 0 and can be increased up to 6.</p>
+<p>Each Attribute has four Skills that are associated with it. Each Skill has its own Rank from 0 to 6. When making a <a href="dice-pool-and-checks.html#skill-check-step-by-step" class="term-link">Skill check</a>, you use the Skill's Rank and its associated Attribute's Rank.</p>
+<h3 id="strength">Strength</h3>
+<p>Your <a href="#strength" class="term-link">Strength</a> measures your character's physical fortitude and athletic power. The Skills associated with your <a href="#strength" class="term-link">Strength</a> are [<a href="#brawl" class="term-link">Brawl</a>, <a href="#might" class="term-link">Might</a>, <a href="#endure" class="term-link">Endure</a>, and <a href="#intimidate" class="term-link">Intimidate</a>]{.underline}.</p>
+<h4 id="brawl">Brawl</h4>
+<p>This is used with all Melee Weapon Attacks and up-close combat techniques. Some tasks that can be completed with a <a href="#brawl" class="term-link">Brawl</a> check include:</p>
+<ul>
+  <li>Making melee attacks with weapons.</li>
+</ul>
+<ul>
+  <li>Blocking attacks with shields.</li>
+</ul>
+<ul>
+  <li>Parrying attacks with a weapon.</li>
+</ul>
+<ul>
+  <li>Making an Unarmed Strike.</li>
+</ul>
+<h4 id="might">Might</h4>
+<p>This is used when you try to brute-strength your way through a hazard or wrestle with a creature. Some tasks that can be completed with a <a href="#might" class="term-link">Might</a> check include:</p>
+<ul>
+  <li>Lifting, pushing, or carrying extremely heavy objects.</li>
+</ul>
+<ul>
+  <li>Grappling and mounting other creatures.</li>
+</ul>
+<ul>
+  <li>Shoving other creatures.</li>
+</ul>
+<ul>
+  <li>Running, climbing, and swimming across difficult terrain or water.</li>
+</ul>
+<ul>
+  <li>Performing exceptionally long, straight jumps.</li>
+</ul>
+<h4 id="endure">Endure</h4>
+<p>This measures your physical fortitude and how well your body deals with or reacts to harmful changes. Some tasks that can be completed with an <a href="#endure" class="term-link">Endure</a> check include:</p>
+<ul>
+  <li>Swimming or climbing for an extended period of time.</li>
+</ul>
+<ul>
+  <li>Resisting a Poison or Disease.</li>
+</ul>
+<ul>
+  <li>Shrugging off some of the pain from damage your body takes.</li>
+</ul>
+<ul>
+  <li>Bracing your body for an attack.</li>
+</ul>
+<h4 id="intimidate">Intimidate</h4>
+<p>This measures how menacing you can make yourself appear to a creature. Some tasks that can be completed with an <a href="#intimidate" class="term-link">Intimidate</a> check include:</p>
+<ul>
+  <li>Sizing yourself up to another creature for respect.</li>
+</ul>
+<ul>
+  <li>Trying to scare a creature into submission.</li>
+</ul>
+<ul>
+  <li>Taunting others to target you out of aggravation or threat.</li>
+</ul>
+<h3 id="agility">Agility</h3>
+<p>This measures your character's nimbleness, reflexes, and motor skills. The Skills associated with <a href="#agility" class="term-link">Agility</a> are [<a href="#move" class="term-link">Move</a>, <a href="#hide" class="term-link">Hide</a>, <a href="#finesse" class="term-link">Finesse</a>, and <a href="#shoot" class="term-link">Shoot</a>]{.underline}.</p>
+<h4 id="move">Move</h4>
+<p>This is a measure of your body's reflexes. Some tasks that can be completed with a <a href="#move" class="term-link">Move</a> check include:</p>
+<ul>
+  <li>Running across or up a wall.</li>
+</ul>
+<ul>
+  <li>Performing acrobatic activities.</li>
+</ul>
+<ul>
+  <li>Dodging an attack or effect.</li>
+</ul>
+<ul>
+  <li>Keeping your balance on difficult surfaces or when pushed.</li>
+</ul>
+<ul>
+  <li>Attempting to land safely from a fall.</li>
+</ul>
+<h4 id="hide">Hide</h4>
+<p>This measures how well you prevent other creatures from noticing you or your actions. Some tasks that can be completed with a <a href="#hide" class="term-link">Hide</a> check include:</p>
+<ul>
+  <li>Hiding behind a bush or large object to not be seen.</li>
+</ul>
+<ul>
+  <li>Hiding a small weapon or object on your person.</li>
+</ul>
+<ul>
+  <li>Preventing yourself from making any sounds while moving or performing a task.</li>
+</ul>
+<h4 id="finesse">Finesse</h4>
+<p>This is a measure of your fine motor skills. Some tasks that can be completed with a <a href="#finesse" class="term-link">Finesse</a> check include:</p>
+<ul>
+  <li>Picking a lock to open it.</li>
+</ul>
+<ul>
+  <li>Disarming a physical trap that was set.</li>
+</ul>
+<ul>
+  <li>Pickpocketing a character without being noticed.</li>
+</ul>
+<ul>
+  <li>Carefully handling volatile objects.</li>
+</ul>
+<h4 id="shoot">Shoot</h4>
+<p>This is used when you aim down and fire a bow or throw a dagger. <a href="#shoot" class="term-link">Shoot</a> is a measure of your precision and accuracy. Some tasks that can be completed with a <a href="#shoot" class="term-link">Shoot</a> check include:</p>
+<ul>
+  <li>Firing a bow or firearm.</li>
+</ul>
+<ul>
+  <li>Arming and firing ranged artillery equipment.</li>
+</ul>
+<ul>
+  <li>Throwing weapons or other objects at a target.</li>
+</ul>
+<h3 id="wits">Wits</h3>
+<p>Your <a href="#wits" class="term-link">Wits</a> measure your perception and critical thinking. The Skills associated with <a href="#wits" class="term-link">Wits</a> are [<a href="#analyze" class="term-link">Analyze</a>, <a href="#scout" class="term-link">Scout</a>, <a href="#insight" class="term-link">Insight</a>, and <a href="#survival" class="term-link">Survival</a>]{.underline}.</p>
+<h4 id="analyze">Analyze</h4>
+<p>This measures your ability to think critically and apply solutions or conclusions to obstacles or questions. Some tasks that can be completed with an <a href="#analyze" class="term-link">Analyze</a> check include:</p>
+<ul>
+  <li>Manipulating the magic from arcane runes or other magical effects.</li>
+</ul>
+<ul>
+  <li>Manipulating complex mechanical devices or vehicles.</li>
+</ul>
+<ul>
+  <li>Investigating an Artifact or object to discover <a href="conditions.html#hidden" class="term-link">hidden</a> properties.</li>
+</ul>
+<ul>
+  <li>Being able to point out important details about something you are observing up close.</li>
+</ul>
+<h4 id="scout">Scout</h4>
+<p>This is a measure of how aware you are of your surroundings. Some tasks that can be completed with a <a href="#scout" class="term-link">Scout</a> check include:</p>
+<ul>
+  <li>Looking around for <a href="conditions.html#hidden" class="term-link">hidden</a> physical traps.</li>
+</ul>
+<ul>
+  <li>Listening and understanding noises from afar or from the other side of a door.</li>
+</ul>
+<ul>
+  <li>Detecting and pointing out creatures that are hiding from you.</li>
+</ul>
+<ul>
+  <li>Detecting any sensory changes in your immediate environment.</li>
+</ul>
+<h4 id="insight">Insight</h4>
+<p>This measures your mind's ability to connect small details and resist mind-altering effects. Some tasks that can be completed with an <a href="#insight" class="term-link">Insight</a> check include:</p>
+<ul>
+  <li>Recalling knowledge that can apply to your situation.</li>
+</ul>
+<ul>
+  <li>Reading a creature's tone and expression to sense their motive.</li>
+</ul>
+<ul>
+  <li>Seeing through illusionary effects and deceptive magic.</li>
+</ul>
+<ul>
+  <li>Resisting magical effects that would forcefully change your perception.</li>
+</ul>
+<h4 id="survival">Survival</h4>
+<p>This measures your natural instincts and resourcefulness in unfamiliar locations. Some tasks that can be completed with a <a href="#survival" class="term-link">Survival</a> check include:</p>
+<ul>
+  <li>Sensing if food or water has been laced with poison or disease.</li>
+</ul>
+<ul>
+  <li>Finding and identifying materials in unknown environments.</li>
+</ul>
+<ul>
+  <li>Tracking down creatures from physical tracks they left.</li>
+</ul>
+<ul>
+  <li>Determining if certain local fauna or flora are hostile toward you.</li>
+</ul>
+<h3 id="empathy">Empathy</h3>
+<p>Your <a href="#empathy" class="term-link">Empathy</a> is a measurement of your understanding and compassion. The Skills associated with <a href="#empathy" class="term-link">Empathy</a> are [<a href="#manipulate" class="term-link">Manipulate</a>, <a href="#perform" class="term-link">Perform</a>, <a href="#medical" class="term-link">Medical</a>, and <a href="#tame" class="term-link">Tame</a>.]{.underline}</p>
+<h4 id="manipulate">Manipulate</h4>
+<p><a href="#manipulate" class="term-link">Manipulate</a> is a measure of your charisma and social skills. Some tasks that can be completed with a <a href="#manipulate" class="term-link">Manipulate</a> check include:</p>
+<ul>
+  <li>Persuading a creature to influence their mood on a topic.</li>
+</ul>
+<ul>
+  <li>Deceiving a creature of your true intent.</li>
+</ul>
+<ul>
+  <li>Convincing a creature to take a course of action.</li>
+</ul>
+<ul>
+  <li>Appealing to a creature's desires.</li>
+</ul>
+<h4 id="perform">Perform</h4>
+<p>Use this when you try to inspire your comrades or insult a creature. <a href="#perform" class="term-link">Perform</a> measures your ability to evoke strong emotions from others through your body language and tone. Some tasks that can be completed with a <a href="#perform" class="term-link">Perform</a> check include:</p>
+<ul>
+  <li>Disguising yourself and pretending to be another creature.</li>
+</ul>
+<ul>
+  <li>Changing your voice to mimic another creature's.</li>
+</ul>
+<ul>
+  <li>Entertaining and distracting creatures.</li>
+</ul>
+<ul>
+  <li>Inspiring and calming your allies suffering from mental dilemmas.</li>
+</ul>
+<h4 id="medical">Medical</h4>
+<p>This measures your understanding of biological organisms and ability to care for a creature's physical needs. Some tasks that can be completed with a <a href="#medical" class="term-link">Medical</a> check include:</p>
+<ul>
+  <li>Treating and patching up a injured creature.</li>
+</ul>
+<ul>
+  <li>Diagnosing a Disease or Poison a creature is suffering from.</li>
+</ul>
+<ul>
+  <li>Identifying injuries and biological details about a corpse.</li>
+</ul>
+<ul>
+  <li>Understanding a creature's basic physiology and natural needs.</li>
+</ul>
+<h4 id="tame">Tame</h4>
+<p>This measures your ability to befriend and work with Beasts and natural wildlife. Some tasks that can be completed with a <a href="#tame" class="term-link">Tame</a> check include:</p>
+<ul>
+  <li>Stopping a starving, carnivorous Beast from attacking you.</li>
+</ul>
+<ul>
+  <li>Taming a wild creature to follow your basic commands.</li>
+</ul>
+<ul>
+  <li>Communicating with more Beast-like folk in other realms.</li>
+</ul>
+
+<nav class="page-nav">
+<a href="terminology.html">← Terminology</a>
+<a href="substituting-skills.html">Substituting Skills →</a>
+</nav>
+</main>
+<script src="site.js"></script>
+</body>
+</html>

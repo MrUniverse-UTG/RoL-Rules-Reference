@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Dice — Realms of Legacy</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<header id="topbar">
+  <button id="menu-btn" aria-label="Toggle navigation">
+    <span></span><span></span><span></span>
+  </button>
+  <a href="index.html" id="site-title">Realms of Legacy</a>
+  <form id="search-form" role="search">
+    <input id="search-input" type="search" placeholder="Search rules…" autocomplete="off" aria-label="Search">
+    <button id="search-btn" type="submit" aria-label="Search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+      </svg>
+    </button>
+  </form>
+</header>
+
+<nav id="sidenav">
+  <ul>
+    <li class="nav-group-label">How to Play</li>
+    <li><a href="the-dice.html">The Dice</a></li>
+<li><a href="dice-pool-and-checks.html">Dice Pool & Checks</a></li>
+<li><a href="degrees-and-dynamic.html">Degrees of Success & Dynamic Checks</a></li>
+<li><a href="invoking-and-opposing.html">Invoking, Opposing & Assisting</a></li>
+<li><a href="group-saves-pushing.html">Group Checks, Saves & Pushing</a></li>
+<li><a href="status-and-damage.html">Status Points & Damage</a></li>
+<li><a href="sorcery-and-spells.html">Sorcery & Spells</a></li>
+<li><a href="impairment-wounds-traumas.html">Impairment, Wounds & Traumas</a></li>
+<li><a href="wound-trauma-tables.html">Wound & Trauma Tables</a></li>
+<li><a href="recovery-and-resting.html">Recovery & Resting</a></li>
+<li><a href="tactical-combat.html">Tactical Combat</a></li>
+<li><a href="freeform-roleplay.html">Freeform Roleplay</a></li>
+<li><a href="veilstrider-conflict.html">Veilstrider Conflict</a></li>
+<li><a href="travel-and-exploration.html">Travel & Exploration</a></li>
+<li><a href="senses-and-movement.html">Senses & Movement</a></li>
+<li><a href="size-and-environment.html">Size & Environment</a></li>
+<li><a href="inventory.html">Inventory</a></li>
+<li><a href="conditions.html">Conditions</a></li>
+<li><a href="diseases-and-curses.html">Diseases & Curses</a></li>
+<li><a href="npcs.html">NPCs</a></li>
+<li><a href="golden-rules.html">Golden Rules & Example of Play</a></li>
+
+    <li class="nav-group-label">PC Creation</li>
+    <li><a href="terminology.html">Terminology</a></li>
+<li><a href="attributes-and-skills.html">Attributes & Skills Defined</a></li>
+<li><a href="substituting-skills.html">Substituting Skills</a></li>
+<li><a href="character-sheet.html">Player Character Sheet</a></li>
+<li><a href="character-creation.html">Character Creation Step-by-Step</a></li>
+<li><a href="example-character.html">Example Character</a></li>
+<li><a href="leveling-up.html">Leveling Up</a></li>
+
+    <li class="nav-group-label">Lineages</li>
+    <li><a href="lineages.html">Lineages — Overview</a></li>
+<li><a href="lineage-abysian.html">Lineage: Abysian</a></li>
+<li><a href="lineage-dryvorn.html">Lineage: Dryvorn</a></li>
+<li><a href="lineage-fueglins.html">Lineage: Fueglins</a></li>
+<li><a href="lineage-guodons.html">Lineage: Guodons</a></li>
+<li><a href="lineage-humans.html">Lineage: Humans</a></li>
+<li><a href="lineage-ocotos.html">Lineage: Ocotos</a></li>
+<li><a href="lineage-pridae.html">Lineage: Pridae</a></li>
+<li><a href="lineage-sylvaniks.html">Lineage: Sylvaniks</a></li>
+<li><a href="lineage-armorai.html">Lineage: Armorai</a></li>
+<li><a href="lineage-darkaen.html">Lineage: Darkaen</a></li>
+<li><a href="lineage-ozonian.html">Lineage: Ozonian</a></li>
+<li><a href="lineage-undead.html">Lineage: Undead</a></li>
+
+  </ul>
+</nav>
+<div id="nav-overlay"></div>
+
+<main id="content">
+<h2>The Dice</h2>
+<h3 id="the-dice">The Dice</h3>
+<p><em>Realms of Legacy</em> is a <a href="dice-pool-and-checks.html#dice-pool-modifiers" class="term-link">dice pool</a> game where players assume the roles of various creatures adventuring together. You will roll a combination of <strong>6-sided dice</strong> and <strong>8-sided dice</strong> to perform tasks. This book references these dice with a number on the left, the letter D, and a number on the right. The number on the left represents the amount of dice you need, and the number on the right represents the type of dice by stating the number of sides those dice have. So, if the game calls for 2d6, you roll two 6-sided dice. We recommend playing with 6d6 and 6d8. Fewer dice may be used, but players may need to record or remember the numbers rolled on a die before rolling it again.</p>
+<p>generated](media/image4.png){width="0.8277777777777777in" height="0.8909722222222223in"}A d6 is a <strong>Base</strong> die, and a d8 is a <strong>Proficiency</strong> die. The more Proficiency dice a character has when performing a task, the better they perform it. Rolling one Proficiency die is more effective than rolling two Base dice.</p>
+<h3 id="checks">Checks</h3>
+<p>Checks are a mechanism used to determine the success or failure of an action. When a player makes a check, they roll a pool of dice to determine what happens. Each die that reads 6 or greater counts as one success. Multiple successes on a single check can provide additional benefits.</p>
+<p><strong>Skill checks</strong> are a core part of <em>Realms of Legacy</em>. Whenever a Player Character (PC) or Non-Player Character (NPC) wants to perform an action with an uncertain outcome, a <a href="dice-pool-and-checks.html#skill-check-step-by-step" class="term-link">Skill check</a> will need to be performed. In Skill checks, players create and roll a pool of dice (also known as a <strong>dice pool</strong>). The number of dice rolled is based on the Ranks of the <strong>Skill</strong> and <strong>Attribute</strong> required to execute the check. To succeed on a <a href="dice-pool-and-checks.html#skill-check-step-by-step" class="term-link">Skill check</a>, you must roll at least one success (6 or higher on a single die).</p>
+<h3 id="attributes-and-skills">Attributes and Skills</h3>
+<p>Each creature has four core Attributes, and each Attribute has four associated Skills:</p>
+<ul>
+  <li>Strength: Brawl, Might, Endure, and Intimidate</li>
+</ul>
+<ul>
+  <li>Agility: Move, Shoot, Finesse, and Hide</li>
+</ul>
+<ul>
+  <li>Wits: Analyze, Scout, Insight, and Survival</li>
+</ul>
+<ul>
+  <li>Empathy: Manipulate, Medical, Perform, and Tame</li>
+</ul>
+<p>Some <strong>abilities</strong> and <strong>traits</strong> allow players to make a <a href="dice-pool-and-checks.html#skill-check-step-by-step" class="term-link">Skill check</a> with an Attribute that is not associated with that Skill. Otherwise, when making a <a href="dice-pool-and-checks.html#skill-check-step-by-step" class="term-link">Skill check</a>, players must use the associated Attribute. For further details on what each Attribute and Skill represents, refer to <strong>Attributes and Skills Defined</strong> (page 34).</p>
+
+<nav class="page-nav">
+<span></span>
+<a href="dice-pool-and-checks.html">Dice Pool & Checks →</a>
+</nav>
+</main>
+<script src="site.js"></script>
+</body>
+</html>

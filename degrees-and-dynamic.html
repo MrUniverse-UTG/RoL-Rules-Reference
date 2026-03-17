@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Degrees of Success & Dynamic Checks — Realms of Legacy</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<header id="topbar">
+  <button id="menu-btn" aria-label="Toggle navigation">
+    <span></span><span></span><span></span>
+  </button>
+  <a href="index.html" id="site-title">Realms of Legacy</a>
+  <form id="search-form" role="search">
+    <input id="search-input" type="search" placeholder="Search rules…" autocomplete="off" aria-label="Search">
+    <button id="search-btn" type="submit" aria-label="Search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+      </svg>
+    </button>
+  </form>
+</header>
+
+<nav id="sidenav">
+  <ul>
+    <li class="nav-group-label">How to Play</li>
+    <li><a href="the-dice.html">The Dice</a></li>
+<li><a href="dice-pool-and-checks.html">Dice Pool & Checks</a></li>
+<li><a href="degrees-and-dynamic.html">Degrees of Success & Dynamic Checks</a></li>
+<li><a href="invoking-and-opposing.html">Invoking, Opposing & Assisting</a></li>
+<li><a href="group-saves-pushing.html">Group Checks, Saves & Pushing</a></li>
+<li><a href="status-and-damage.html">Status Points & Damage</a></li>
+<li><a href="sorcery-and-spells.html">Sorcery & Spells</a></li>
+<li><a href="impairment-wounds-traumas.html">Impairment, Wounds & Traumas</a></li>
+<li><a href="wound-trauma-tables.html">Wound & Trauma Tables</a></li>
+<li><a href="recovery-and-resting.html">Recovery & Resting</a></li>
+<li><a href="tactical-combat.html">Tactical Combat</a></li>
+<li><a href="freeform-roleplay.html">Freeform Roleplay</a></li>
+<li><a href="veilstrider-conflict.html">Veilstrider Conflict</a></li>
+<li><a href="travel-and-exploration.html">Travel & Exploration</a></li>
+<li><a href="senses-and-movement.html">Senses & Movement</a></li>
+<li><a href="size-and-environment.html">Size & Environment</a></li>
+<li><a href="inventory.html">Inventory</a></li>
+<li><a href="conditions.html">Conditions</a></li>
+<li><a href="diseases-and-curses.html">Diseases & Curses</a></li>
+<li><a href="npcs.html">NPCs</a></li>
+<li><a href="golden-rules.html">Golden Rules & Example of Play</a></li>
+
+    <li class="nav-group-label">PC Creation</li>
+    <li><a href="terminology.html">Terminology</a></li>
+<li><a href="attributes-and-skills.html">Attributes & Skills Defined</a></li>
+<li><a href="substituting-skills.html">Substituting Skills</a></li>
+<li><a href="character-sheet.html">Player Character Sheet</a></li>
+<li><a href="character-creation.html">Character Creation Step-by-Step</a></li>
+<li><a href="example-character.html">Example Character</a></li>
+<li><a href="leveling-up.html">Leveling Up</a></li>
+
+    <li class="nav-group-label">Lineages</li>
+    <li><a href="lineages.html">Lineages — Overview</a></li>
+<li><a href="lineage-abysian.html">Lineage: Abysian</a></li>
+<li><a href="lineage-dryvorn.html">Lineage: Dryvorn</a></li>
+<li><a href="lineage-fueglins.html">Lineage: Fueglins</a></li>
+<li><a href="lineage-guodons.html">Lineage: Guodons</a></li>
+<li><a href="lineage-humans.html">Lineage: Humans</a></li>
+<li><a href="lineage-ocotos.html">Lineage: Ocotos</a></li>
+<li><a href="lineage-pridae.html">Lineage: Pridae</a></li>
+<li><a href="lineage-sylvaniks.html">Lineage: Sylvaniks</a></li>
+<li><a href="lineage-armorai.html">Lineage: Armorai</a></li>
+<li><a href="lineage-darkaen.html">Lineage: Darkaen</a></li>
+<li><a href="lineage-ozonian.html">Lineage: Ozonian</a></li>
+<li><a href="lineage-undead.html">Lineage: Undead</a></li>
+
+  </ul>
+</nav>
+<div id="nav-overlay"></div>
+
+<main id="content">
+<h2>Degrees of Success & Dynamic Checks</h2>
+<h3 id="degrees-of-success">Degrees of Success</h3>
+<p>Rolling at least one 6 or higher counts as a successful <a href="dice-pool-and-checks.html#skill-check-step-by-step" class="term-link">Skill check</a>, but achieving more than one success in a single roll can further enhance the check's outcome. There are three degrees of success that can be applied to some actions. Actions that do not specify any additional effects from the degrees of success do not grant additional benefits.</p>
+<ul>
+  <li><strong>Success</strong>: Rolling at least one success means that you succeed in the task you are trying to accomplish.</li>
+</ul>
+<ul>
+  <li><strong>Critical Success</strong>: Rolling three to four successes turns your success into a critical success.</li>
+</ul>
+<ul>
+  <li><strong>Supercritical Success</strong>: Rolling five or more successes turns your success into a supercritical success.</li>
+</ul>
+<h3 id="static-vs-dynamic-checks">Static vs Dynamic Checks</h3>
+<p>In <em>Realms of Legacy</em>, there are two types of Skill checks the GM can call for:</p>
+<p><strong>Static</strong> checks are used when a creature wishes to execute an action that is outlined in the rules.</p>
+<ul>
+  <li>The check required for any action is noted in the action's description, as are the consequences for failing the check.</li>
+</ul>
+<ul>
+  <li>For actions that do not specify failure consequences, a failed <a href="#static-vs-dynamic-checks" class="term-link">Static check</a> indicates the action was unsuccessful.</li>
+</ul>
+<ul>
+  <li>Unless otherwise noted, a creature may try the action again if circumstances permit, though this may consume additional time.</li>
+</ul>
+<p><strong>\ Dynamic</strong> checks are used when a creature wishes to undertake an action that isn't explicitly outlined in these rules or when a creature aims to use a defined action in an unanticipated manner. In this check, the GM determines the relevant Skill and the two primary components of a Dynamic <a href="dice-pool-and-checks.html#skill-check-step-by-step" class="term-link">Skill check</a>: <strong>Difficulty</strong> and <strong>Danger</strong>.</p>
+<h4 id="difficulty">Difficulty</h4>
+<p>This illustrates how challenging the action will be, given the circumstances. The GM assigns one of four Difficulties: Moderate, Hard, Extreme, or Nigh Impossible. If an action isn't at least Moderately difficult, the GM should simply allow it with no roll.</p>
+<p>To assess the <a href="#difficulty" class="term-link">Difficulty</a>, GMs should consider both physical and social obstacles present. <strong>Physical obstacles</strong> might include terrain, structures, environmental conditions, or other barriers hindering the PC. <strong>Social obstacles</strong> are the consequences for NPCs of being swayed by the PCs. When assessing these obstacles, prioritize the most significant challenges to determine the <a href="#difficulty" class="term-link">Difficulty</a>.</p>
+<div class="note">Fabrizio tries to convince the guards that he is a new guard and needs access to the barracks. The guards aren't sure if he's telling the truth, and granting access to an imposter would have serious consequences since the Duke in charge has executed other guards for less. This is considered an Extreme social obstacle.</div>
+<h4 id="difficulty-guide">Difficulty Guide</h4>
+<div class="tbl">
+<table>
+<caption>Difficulty Guide</caption>
+<thead><tr><th>Difficulty (Modifier)</th><th>Physical Obstacles</th><th>Social Obstacles</th></tr></thead>
+<tbody>
+<tr><td>Moderate (0)</td><td>General Terrain, Standard Constructs</td><td>Little to No Consequence</td></tr>
+<tr><td>Hard (-1 to -2)</td><td>Warped Terrain, Advanced Constructs</td><td>Unfavorable Consequence</td></tr>
+<tr><td>Extreme (-3 to -4)</td><td>Hostile Terrain, Complex Constructs</td><td>Detrimental Consequence</td></tr>
+<tr><td>Nigh Impossible (-5 to -6)</td><td>Insane Terrain, Hazardous Constructs</td><td>Devastating Consequence</td></tr>
+</tbody>
+</table>
+</div>
+<h4 id="danger">Danger</h4>
+<p>This illustrates the severity of consequences that can happen for failing the check. Dynamic Skill checks have one of four <a href="#danger" class="term-link">Danger</a> categories: Safe, Risky, Dangerous, or Destructive.</p>
+<div class="note">The GM should always inform the players of the <a href="#danger" class="term-link">Danger</a> of a <a href="#static-vs-dynamic-checks" class="term-link">Dynamic check</a> even if their PCs aren't yet aware of the risk. This gives the players agency when crafting the narrative with the GM.</div>
+<div class="note"><strong>Safe</strong>: A failed check results in the inability to try that action again under the exact same circumstances. If conditions change or a new factor emerges, the GM might permit another attempt. <strong>Risky</strong>: A failed check results in consequences that could include taking damage, losing a basic item, offending someone, or the emergence of a new complication in the scenario. <strong>Dangerous</strong>: A failed check carries significant consequences that could include acquiring a <a href="wound-trauma-tables.html#wound-table" class="term-link">Wound</a> or <a href="wound-trauma-tables.html#trauma-table" class="term-link">Trauma</a>, a piece of gear getting broken, starting a fight, or the emergence of a situation that jeopardizes the entire group. <strong>Destructive</strong>: A failed check can result in a permanent <a href="wound-trauma-tables.html#wound-table" class="term-link">Wound</a> or <a href="wound-trauma-tables.html#trauma-table" class="term-link">Trauma</a>, character death, or destruction of your reputation. This should be reserved for extreme circumstances or a situation that has escalated from the previous <a href="#danger" class="term-link">Danger</a>.</div>
+<p><a href="wound-trauma-tables.html#wound-table" class="term-link">Wounds</a> and <a href="wound-trauma-tables.html#trauma-table" class="term-link">Traumas</a> are physical and mental scars, detailed on page 12.</p>
+<div class="note">When a player fails a Dynamic <a href="dice-pool-and-checks.html#skill-check-step-by-step" class="term-link">Skill check</a>, the GM can inflict one consequence appropriate to that <a href="#danger" class="term-link">Danger</a> Level. Although GMs are required to disclose the <a href="#danger" class="term-link">Danger</a> of the check before the player rolls, they don't have to disclose the exact consequences they have chosen to inflict if the check fails.</div>
+<p>If a failed check would inflict damage to a PC, that PC may activate any defensive abilities against the damage.</p>
+
+<nav class="page-nav">
+<a href="dice-pool-and-checks.html">← Dice Pool & Checks</a>
+<a href="invoking-and-opposing.html">Invoking, Opposing & Assisting →</a>
+</nav>
+</main>
+<script src="site.js"></script>
+</body>
+</html>
