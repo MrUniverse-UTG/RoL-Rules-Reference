@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Diseases & Curses — Realms of Legacy</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<header id="topbar">
+  <button id="menu-btn" aria-label="Toggle navigation">
+    <span></span><span></span><span></span>
+  </button>
+  <a href="index.html" id="site-title">Realms of Legacy</a>
+  <form id="search-form" role="search">
+    <input id="search-input" type="search" placeholder="Search rules…" autocomplete="off" aria-label="Search">
+    <button id="search-btn" type="submit" aria-label="Search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+      </svg>
+    </button>
+  </form>
+</header>
+
+<nav id="sidenav">
+  <ul>
+    <li class="nav-group-label">How to Play</li>
+    <li><a href="the-dice.html">The Dice</a></li>
+<li><a href="dice-pool-and-checks.html">Dice Pool & Checks</a></li>
+<li><a href="degrees-and-dynamic.html">Degrees of Success & Dynamic Checks</a></li>
+<li><a href="invoking-and-opposing.html">Invoking, Opposing & Assisting</a></li>
+<li><a href="group-saves-pushing.html">Group Checks, Saves & Pushing</a></li>
+<li><a href="status-and-damage.html">Status Points & Damage</a></li>
+<li><a href="sorcery-and-spells.html">Sorcery & Spells</a></li>
+<li><a href="impairment-wounds-traumas.html">Impairment, Wounds & Traumas</a></li>
+<li><a href="wound-trauma-tables.html">Wound & Trauma Tables</a></li>
+<li><a href="recovery-and-resting.html">Recovery & Resting</a></li>
+<li><a href="tactical-combat.html">Tactical Combat</a></li>
+<li><a href="freeform-roleplay.html">Freeform Roleplay</a></li>
+<li><a href="veilstrider-conflict.html">Veilstrider Conflict</a></li>
+<li><a href="travel-and-exploration.html">Travel & Exploration</a></li>
+<li><a href="senses-and-movement.html">Senses & Movement</a></li>
+<li><a href="size-and-environment.html">Size & Environment</a></li>
+<li><a href="inventory.html">Inventory</a></li>
+<li><a href="conditions.html">Conditions</a></li>
+<li><a href="diseases-and-curses.html">Diseases & Curses</a></li>
+<li><a href="npcs.html">NPCs</a></li>
+<li><a href="golden-rules.html">Golden Rules & Example of Play</a></li>
+
+    <li class="nav-group-label">PC Creation</li>
+    <li><a href="terminology.html">Terminology</a></li>
+<li><a href="attributes-and-skills.html">Attributes & Skills Defined</a></li>
+<li><a href="substituting-skills.html">Substituting Skills</a></li>
+<li><a href="character-sheet.html">Player Character Sheet</a></li>
+<li><a href="character-creation.html">Character Creation Step-by-Step</a></li>
+<li><a href="example-character.html">Example Character</a></li>
+<li><a href="leveling-up.html">Leveling Up</a></li>
+
+    <li class="nav-group-label">Lineages</li>
+    <li><a href="lineages.html">Lineages — Overview</a></li>
+<li><a href="lineage-abysian.html">Lineage: Abysian</a></li>
+<li><a href="lineage-dryvorn.html">Lineage: Dryvorn</a></li>
+<li><a href="lineage-fueglins.html">Lineage: Fueglins</a></li>
+<li><a href="lineage-guodons.html">Lineage: Guodons</a></li>
+<li><a href="lineage-humans.html">Lineage: Humans</a></li>
+<li><a href="lineage-ocotos.html">Lineage: Ocotos</a></li>
+<li><a href="lineage-pridae.html">Lineage: Pridae</a></li>
+<li><a href="lineage-sylvaniks.html">Lineage: Sylvaniks</a></li>
+<li><a href="lineage-armorai.html">Lineage: Armorai</a></li>
+<li><a href="lineage-darkaen.html">Lineage: Darkaen</a></li>
+<li><a href="lineage-ozonian.html">Lineage: Ozonian</a></li>
+<li><a href="lineage-undead.html">Lineage: Undead</a></li>
+
+  </ul>
+</nav>
+<div id="nav-overlay"></div>
+
+<main id="content">
+<h2>Diseases & Curses</h2>
+<h3 id="diseases-and-curses">Diseases and Curses</h3>
+<p><strong>Diseases</strong> are infections that creatures obtain. They range in severity from a small negative effect to a deadly effect that will kill its host if not cleansed in time. Diseases without a set duration last for 1 month.</p>
+<p>While powerful magic can cleanse a Disease, it is also possible to recover from one naturally over time. After completing a <a href="recovery-and-resting.html#light-rest" class="term-link">Light Rest</a>, a diseased creature may attempt an Endure save to end the Disease early. Alternatively, another creature can use a medical kit to make a Medical check during that rest in an attempt to cure the Disease. The GM may assign a <a href="degrees-and-dynamic.html#difficulty" class="term-link">Difficulty</a> to either check. On a failure, the same creature cannot attempt to cure that Disease again for 7 days. A diseased creature that completes a <a href="recovery-and-resting.html#full-rest" class="term-link">Full Rest</a> is automatically cured.</p>
+<p><strong>\ Curses</strong> are similar to Diseases but much harder to get rid of. These are magical in nature and bind to the creature. They cannot be removed naturally, but the GM should create an act that the creature can accomplish to be free from the Curse based on the nature of its source. Unlike Diseases, Curses don't spread from creature to creature, as the nature of the Curse often determines its targets.</p>
+<p><strong>Cursed Diseases</strong> continue to produce the Disease indefinitely. These are nearly impossible to remove as both the Disease and the Curse must be cleansed within 1 minute of each other.</p>
+<ul>
+  <li>When using an effect that cleanses a Disease, the Curse will reapply the Disease after 1 minute if it isn't removed.</li>
+</ul>
+<ul>
+  <li>If the Curse is removed, but the creature is still Diseased, the Disease will reapply the Curse on the creature after 1 minute if it is not cleansed.</li>
+</ul>
+<h4 id="common-diseases">Common Diseases</h4>
+<div class="tbl">
+<table>
+<caption>Common Diseases</caption>
+<thead><tr><th>Name</th><th>Effect</th></tr></thead>
+<tbody>
+<tr><td><strong>Common Cold</strong></td><td>The creature has the <a href="conditions.html#poisoned" class="term-link">Poisoned</a> condition and a -1 modifier to all skill checks.</td></tr>
+<tr><td><strong>Stonescale</strong></td><td>The creature's body starts to turn to stone. Every 24 hours, the creature must make an Endure save. On a failed save, they lose 5 Speed. If their Speed is reduced to 0 from this Disease, they fully turn to stone and gain the cursed disease Petrification permanently. A creature with Petrification stops aging, no longer needs food or air, gains resistance to all damage, and cannot move or take any actions.</td></tr>
+<tr><td><strong>Shimmer</strong></td><td>The creature's muscles tremor and randomly tense up. They gain a -2 modifier on all Agility checks.</td></tr>
+<tr><td><strong>Moonshadow</strong></td><td>The creature has a hard time recovering from injuries. Whenever this creature finishes a <a href="recovery-and-resting.html#light-rest" class="term-link">Light Rest</a>, they only regain up to half their max <a href="recovery-and-resting.html#recovery-dice" class="term-link">Recovery dice</a>.</td></tr>
+<tr><td><strong>Enragion</strong></td><td>This creature's nerves are constantly on edge. Whenever this creature takes damage, they must make an Insight save. On a failed save, this creature gains the <a href="conditions.html#enraged" class="term-link">Enraged</a> Condition until the end of their next turn.</td></tr>
+<tr><td><strong>Minwhip</strong></td><td>The creature's mind burns with pain. Whenever this creature casts a Spell or begins a turn while focusing on a Spell, they take 8 Psychic damage.</td></tr>
+<tr><td><strong>Brittle</strong></td><td>The creature's bones and skin become frail. This creature's HP has vulnerability to Slash, Pierce, Blunt, and Force damage.</td></tr>
+<tr><td><strong>The Plague</strong></td><td>The creature's body temperature drops and they feel drained of all life for 30 days. They gain the <a href="conditions.html#exhausted" class="term-link">Exhausted</a> Condition. If this Disease is not cleansed by the end of the 30 days, the creature dies.</td></tr>
+</tbody>
+</table>
+</div>
+<h4 id="common-curses">Common Curses</h4>
+<div class="tbl">
+<table>
+<caption>Common Curses</caption>
+<thead><tr><th>Name</th><th>Effect</th><th>Possible Remedies</th></tr></thead>
+<tbody>
+<tr><td><strong>Unrest</strong></td><td>Whenever this creature uses a Recovery die, they always roll a 3.</td><td>This creature must spend a week resting at the most luxurious location they know.</td></tr>
+<tr><td><strong>Stench</strong></td><td>The creature smells foul to any other creature near them. This creature gains a -2 modifier to Manipulate and Tame checks.</td><td>This creature must bathe in the sacred lagoon of Yoborus or in water that hails from there.</td></tr>
+<tr><td><strong>Attachment</strong></td><td>The creature becomes attached to a specific creature or object and refuses to part with it. If this creature is more than 15 feet away from their attachment, they gain the <a href="conditions.html#enraged" class="term-link">Enraged</a> Condition until they come within 15 feet of it.</td><td>The creature or object that the Cursed creature is attached to must permanently scar the Cursed creature, be it physically or mentally.</td></tr>
+<tr><td><strong>Loyalty</strong></td><td>This creature's tongue has been Cursed to force them to keep their vows. Whenever this creature breaks a promise, they gain a <a href="wound-trauma-tables.html#trauma-table" class="term-link">Trauma</a> with the recovery time "until the Curse of Loyalty is removed." They can have multiple stacks of this <a href="wound-trauma-tables.html#trauma-table" class="term-link">Trauma</a>.</td><td>Someone must break a promise made to the Cursed creature in a way that harms the Cursed creature.</td></tr>
+<tr><td><strong>Undeath</strong></td><td>The Cursed creature cannot die, but whenever they roll for a <a href="wound-trauma-tables.html#wound-table" class="term-link">Wound</a> or <a href="wound-trauma-tables.html#trauma-table" class="term-link">Trauma</a>, it is always a Critical <a href="wound-trauma-tables.html#wound-table" class="term-link">Wound</a> or <a href="wound-trauma-tables.html#trauma-table" class="term-link">Trauma</a>. On a <a href="wound-trauma-tables.html#wound-table" class="term-link">Wound</a> or <a href="wound-trauma-tables.html#trauma-table" class="term-link">Trauma</a> that would kill the creature, their body instead turns into a small, near-indestructible crystal orb. When planted 5 feet deep in earth that is not subjected to sunlight, their body reforms after 24 hours, cleansed of all <a href="wound-trauma-tables.html#wound-table" class="term-link">Wounds</a> and <a href="wound-trauma-tables.html#trauma-table" class="term-link">Traumas</a>. After reforming, one minor physical detail about them changes (hair color, skin color, eye color, etc.).</td><td>Plant the orb in soil from one of Necropolis' holy gardens, shrines, or something equivalent. The next time the body reforms, the Curse is removed.</td></tr>
+<tr><td><strong>Shadows</strong></td><td>The creature's eyes go pure black as they begin to absorb much more light from all sources. While Cursed, the creature has Gloom Vision, but while within light, suffers a -2 modifier on all attacks and checks that rely on sight.</td><td>Consume the eyes of a Demon. When they do, must make an Endure save to prevent vomiting the eyes up.</td></tr>
+<tr><td><strong>Lichdom</strong></td><td>The creature begins to look and feel young. They must consume at least one soul a week, or Lichdom will become a Cursed Disease. When Lichdom becomes a Cursed Disease, their skin starts to decompose quickly. This decomposition will not damage or kill them. After a week of decomposition, they become Undead, and souls cannot revitalize their youth.</td><td>No common remedies outside of powerful magic. If Lichdom is cleansed after it becomes a Cursed Disease, it kills the patient, as their Undead body transforms into a normal corpse.</td></tr>
+<tr><td><strong>Mind Blank</strong></td><td>The creature's Wits and Empathy Ranks become 0. They cannot speak clearly, cast Spells, or recall events that have happened more than a week prior.</td><td>When the Cursed creature encounters something that holds significant meaning to them from their past, they may make an Insight save, cleansing the Curse on a success. They can only do this once per week.</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="common-cursed-diseases">Common Cursed Diseases</h3>
+<h4 id="netheropy">Netheropy</h4>
+<p>When a creature contracts this Cursed Disease, the GM will choose what animal was bound to their blood from the following options:</p>
+<ul>
+  <li>Wolf</li>
+</ul>
+<ul>
+  <li>Tiger</li>
+</ul>
+<ul>
+  <li>Boar</li>
+</ul>
+<ul>
+  <li>Bear</li>
+</ul>
+<p>The afflicted creature's type gains the Demon category (i.e., Demon Humanoid). They gain the ability to use a Quick action to assume a <strong>Hellbound</strong> form or transform back to their normal form. Their Hellbound form is a demonic Animal Form with Humanoid features. While in Hellbound form the afflicted creature gains the following traits:</p>
+<ul>
+  <li>They become a half-animal, half-Humanoid Monster that glows with fiery veins and feels hot to touch.</li>
+</ul>
+<ul>
+  <li>If they are <a href="conditions.html#bloodied" class="term-link">Bloodied</a>, they regain 10 HP at the start of their turn, so long as they are not <a href="conditions.html#impaired" class="term-link">Impaired</a>.</li>
+</ul>
+<ul>
+  <li>Their HP has resistance against Fire damage.</li>
+</ul>
+<ul>
+  <li>Their Speed increases by 10.</li>
+</ul>
+<ul>
+  <li>Their Strength Rank increases by 2, to a max of 8.</li>
+</ul>
+<ul>
+  <li>They gain access to a Claw attack, an Unarmed Strike that has a base damage of 6 Slash plus 4 Fire.</li>
+</ul>
+<p>The afflicted creature also has the following conditions:</p>
+<ul>
+  <li>Whenever the afflicted creature takes damage, they must succeed on an Insight save or gain the <a href="conditions.html#enraged" class="term-link">Enraged</a> Condition until the end of their next turn.</li>
+</ul>
+<ul>
+  <li>If they start their turn with a Virophage within 60 feet, they must make an Insight save or gain the <a href="conditions.html#enraged" class="term-link">Enraged</a> Condition until they end their turn more than 60 feet away from any <strong>Virophage</strong> (a specific creature type).</li>
+</ul>
+<ul>
+  <li>Whenever they gain the <a href="conditions.html#enraged" class="term-link">Enraged</a> Condition, they transform into their Hellbound form and prioritize using Claw attacks.</li>
+</ul>
+<ul>
+  <li>Their HP has vulnerability to Radiant damage and weapons blessed by the Divine Realms.</li>
+</ul>
+<ul>
+  <li>They can't gain another Cursed Disease.</li>
+</ul>
+<h4 id="vampirism">Vampirism</h4>
+<p>The afflicted creature's blood is tainted with the corruption of the Virophage. When a creature contracts this Cursed Disease, they become pale and gain the following traits:</p>
+<ul>
+  <li>Their creature type gains the Virotouched category (i.e., Virotouched Humanoid).</li>
+</ul>
+<ul>
+  <li>They gain Nightvision.</li>
+</ul>
+<ul>
+  <li>Their HP gains resistance to Necrotic damage and they gain immunity from other Diseases and Cursed Diseases.</li>
+</ul>
+<ul>
+  <li>They can use a Quick action to transform into a Bat or Wolf.</li>
+</ul>
+<p>-   <strong>As a bat</strong>, their size becomes Small and they gain a 60-foot > Fly Speed. They retain their Wits and Empathy, but their > Strength and Agility become 1.</p>
+<p>-   <strong>As a wolf</strong>, their Speed increases by 10 and they gain a +1 > modifier for each ally within 5 feet of their target. They > retain their Wits and Empathy, but their Strength and Agility > become 4.</p>
+<ul>
+  <li>They gain access to Bite, an Unarmed Strike with a base damage of 2 Pierce plus 6 Necrotic. They heal HP equal to the Necrotic damage their Bite deals to another creature's HP.</li>
+</ul>
+<ul>
+  <li>They may use this in Wolf form, where the pierce damage increases to 6.</li>
+</ul>
+<ul>
+  <li>They do not age and no longer need to drink water or sleep.</li>
+</ul>
+<p>A creature afflicted with Vampirism also has the following conditions:</p>
+<ul>
+  <li>They become <a href="conditions.html#exhausted" class="term-link">Exhausted</a> while exposed to direct sunlight.</li>
+</ul>
+<ul>
+  <li>Their HP is vulnerable to Radiant damage and weapons blessed by the Divine Realms.</li>
+</ul>
+<ul>
+  <li>They must consume the blood of a creature from the traditional Lineages. When you consume blood, you can choose to <strong>Drain</strong> or <strong>Sip</strong>.</li>
+</ul>
+<p>-   Draining a creature kills them.</p>
+<p>-   Sipping from a creature does not kill them, but reduces their > Max HP by 10 permanently and causes them to contract > Vampirism.</p>
+<p>-   The GM determines when your hunger resurfaces, and how long you > remain sated after feeding. This interval may vary based on > circumstances.</p>
+<p>-   If you fail to consume blood within 24 hours of becoming aware > of your hunger, you gain the <a href="conditions.html#enraged" class="term-link">Enraged</a> condition. This condition > lasts until you feed.</p>
+
+<nav class="page-nav">
+<a href="conditions.html">← Conditions</a>
+<a href="npcs.html">NPCs →</a>
+</nav>
+</main>
+<script src="site.js"></script>
+</body>
+</html>

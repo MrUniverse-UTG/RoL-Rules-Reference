@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NPCs — Realms of Legacy</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<header id="topbar">
+  <button id="menu-btn" aria-label="Toggle navigation">
+    <span></span><span></span><span></span>
+  </button>
+  <a href="index.html" id="site-title">Realms of Legacy</a>
+  <form id="search-form" role="search">
+    <input id="search-input" type="search" placeholder="Search rules…" autocomplete="off" aria-label="Search">
+    <button id="search-btn" type="submit" aria-label="Search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+      </svg>
+    </button>
+  </form>
+</header>
+
+<nav id="sidenav">
+  <ul>
+    <li class="nav-group-label">How to Play</li>
+    <li><a href="the-dice.html">The Dice</a></li>
+<li><a href="dice-pool-and-checks.html">Dice Pool & Checks</a></li>
+<li><a href="degrees-and-dynamic.html">Degrees of Success & Dynamic Checks</a></li>
+<li><a href="invoking-and-opposing.html">Invoking, Opposing & Assisting</a></li>
+<li><a href="group-saves-pushing.html">Group Checks, Saves & Pushing</a></li>
+<li><a href="status-and-damage.html">Status Points & Damage</a></li>
+<li><a href="sorcery-and-spells.html">Sorcery & Spells</a></li>
+<li><a href="impairment-wounds-traumas.html">Impairment, Wounds & Traumas</a></li>
+<li><a href="wound-trauma-tables.html">Wound & Trauma Tables</a></li>
+<li><a href="recovery-and-resting.html">Recovery & Resting</a></li>
+<li><a href="tactical-combat.html">Tactical Combat</a></li>
+<li><a href="freeform-roleplay.html">Freeform Roleplay</a></li>
+<li><a href="veilstrider-conflict.html">Veilstrider Conflict</a></li>
+<li><a href="travel-and-exploration.html">Travel & Exploration</a></li>
+<li><a href="senses-and-movement.html">Senses & Movement</a></li>
+<li><a href="size-and-environment.html">Size & Environment</a></li>
+<li><a href="inventory.html">Inventory</a></li>
+<li><a href="conditions.html">Conditions</a></li>
+<li><a href="diseases-and-curses.html">Diseases & Curses</a></li>
+<li><a href="npcs.html">NPCs</a></li>
+<li><a href="golden-rules.html">Golden Rules & Example of Play</a></li>
+
+    <li class="nav-group-label">PC Creation</li>
+    <li><a href="terminology.html">Terminology</a></li>
+<li><a href="attributes-and-skills.html">Attributes & Skills Defined</a></li>
+<li><a href="substituting-skills.html">Substituting Skills</a></li>
+<li><a href="character-sheet.html">Player Character Sheet</a></li>
+<li><a href="character-creation.html">Character Creation Step-by-Step</a></li>
+<li><a href="example-character.html">Example Character</a></li>
+<li><a href="leveling-up.html">Leveling Up</a></li>
+
+    <li class="nav-group-label">Lineages</li>
+    <li><a href="lineages.html">Lineages — Overview</a></li>
+<li><a href="lineage-abysian.html">Lineage: Abysian</a></li>
+<li><a href="lineage-dryvorn.html">Lineage: Dryvorn</a></li>
+<li><a href="lineage-fueglins.html">Lineage: Fueglins</a></li>
+<li><a href="lineage-guodons.html">Lineage: Guodons</a></li>
+<li><a href="lineage-humans.html">Lineage: Humans</a></li>
+<li><a href="lineage-ocotos.html">Lineage: Ocotos</a></li>
+<li><a href="lineage-pridae.html">Lineage: Pridae</a></li>
+<li><a href="lineage-sylvaniks.html">Lineage: Sylvaniks</a></li>
+<li><a href="lineage-armorai.html">Lineage: Armorai</a></li>
+<li><a href="lineage-darkaen.html">Lineage: Darkaen</a></li>
+<li><a href="lineage-ozonian.html">Lineage: Ozonian</a></li>
+<li><a href="lineage-undead.html">Lineage: Undead</a></li>
+
+  </ul>
+</nav>
+<div id="nav-overlay"></div>
+
+<main id="content">
+<h2>NPCs</h2>
+<h3 id="npcs">NPCs</h3>
+<p>As PCs adventure and expand their influence and legacy in the realms, they may encounter creatures who are impressed by them or aligned with their goals. These creatures might offer their services and can be recruited as <strong>Followers</strong>. Each <a href="#npcs" class="term-link">Follower</a> has their own <strong>NPC stat block</strong>. A PC cannot recruit a <a href="#npcs" class="term-link">Follower</a> whose <strong>Challenge Level</strong> that exceeds half their own. Once recruited, Followers offer their services, handling tasks like delivering messages, tidying up, or procuring supplies. While they are loyal and helpful, Followers do not join in combat situations unless elevated to the status of a <strong>Companion</strong>.</p>
+<h4 id="npc-companions">NPC Companions</h4>
+<p>PCs can recruit one of their Followers as a <a href="#npc-companions" class="term-link">Companion</a>. Companions have their own initiative, actions, Skills, Attributes, and Spells. They accompany PCs in their adventures and participate in combat. If the NPC's loyalty to the PCs is sufficiently high, the GM can permit a PC to control the <a href="#npc-companions" class="term-link">Companion</a>'s actions during combat. However, outside of combat scenarios, the GM retains control over the <a href="#npc-companions" class="term-link">Companion</a>. The GM may also reassume control of a <a href="#npc-companions" class="term-link">Companion</a> if their loyalty to the PC is jeopardized or if circumstances demand it.</p>
+<p>Companions are meant to complement a smaller group of PCs. The total number of Companions a party can have is equal to 6 minus the number of PCs in the party, with a minimum of 1 <a href="#npc-companions" class="term-link">Companion</a>.</p>
+<h4 id="npc-action-limitations">NPC Action Limitations</h4>
+<p>When controlling an NPC, remember that they do not use <a href="tactical-combat.html#actions" class="term-link">Action Points</a> like PCs. Instead, NPCs have 2 actions and 1 reaction per round. Only one of their two actions may be used to perform a Standard Action.</p>
+<p>While NPCs can perform most of the actions that PCs can, there are some exceptions. Keep these in mind when running an NPC.</p>
+<p><strong>\ Dodge, Block, or Parry</strong>: By default, an NPC cannot use these actions. An NPC that can perform these actions will have it stated in their stat block. Humanoid NPCs that become companions can Block attacks if they are wielding a shield or Parry melee attacks if they are wielding a non-Heavy melee weapon. When they do, they inflict a negative modifier on the attack equal to the shield's defense rating or their Opposed Brawl.</p>
+<p><strong>Taunt</strong>: By default, an NPC cannot use this action. Some NPCs will have a special trait that allows a variant of this action to be performed.</p>
+<p>Summoned Companions</p>
+<p>Companions summoned through spells or magical effects do not count against the maximum number of Companions a PC can recruit or control.</p>
+<h4 id="npcs-at-0-hp-or-0-mp">NPCs at 0 HP or 0 MP</h4>
+<p>Normally, when an <strong>NPC reaches 0 HP</strong>, they are slain. However, the GM may choose to have them become <a href="conditions.html#impaired" class="term-link">Impaired</a> instead of being killed. When an NPC becomes <a href="conditions.html#impaired" class="term-link">Impaired</a>, they become <a href="conditions.html#unconscious" class="term-link">Unconscious</a> and gain one <strong>Doom Stack</strong> instead of a <a href="wound-trauma-tables.html#wound-table" class="term-link">Wound</a>.</p>
+<ul>
+  <li>Each <a href="#npcs-at-0-hp-or-0-mp" class="term-link">Doom Stack</a> imposes a -1 modifier to all Skill checks.</li>
+</ul>
+<ul>
+  <li>If an NPC accumulates five <a href="#npcs-at-0-hp-or-0-mp" class="term-link">Doom Stacks</a>, they are slain.</li>
+</ul>
+<ul>
+  <li>NPC Companions always gain <a href="#npcs-at-0-hp-or-0-mp" class="term-link">Doom Stacks</a> instead of dying when they become <a href="conditions.html#impaired" class="term-link">Impaired</a> from damage.</li>
+</ul>
+<p>Like PCs, NPCs can have the <a href="conditions.html#impaired" class="term-link">Impaired</a> Condition removed with a Bandage or Galvanize action. However, <a href="#npcs-at-0-hp-or-0-mp" class="term-link">Doom Stacks</a> only reset to 0 when the NPC completes a Light or <a href="recovery-and-resting.html#full-rest" class="term-link">Full Rest</a>.</p>
+<p>Summoned Companions are always destroyed if they become <a href="conditions.html#impaired" class="term-link">Impaired</a> or take even one <a href="#npcs-at-0-hp-or-0-mp" class="term-link">Doom Stack</a>.</p>
+<p>Whenever an NPC would gain a <a href="wound-trauma-tables.html#wound-table" class="term-link">Wound</a> (e.g., from a trap or hazard), they gain a <a href="#npcs-at-0-hp-or-0-mp" class="term-link">Doom Stack</a> instead, even if it does not make them <a href="conditions.html#impaired" class="term-link">Impaired</a>.</p>
+<p>When an <strong>NPC reaches 0 MP</strong>, they are not slain nor do they gain a <a href="#npcs-at-0-hp-or-0-mp" class="term-link">Doom Stack</a>. Instead they fall <a href="conditions.html#unconscious" class="term-link">Unconscious</a> until they regain at least 1 MP. Gaining a <a href="wound-trauma-tables.html#trauma-table" class="term-link">Trauma</a> reduces their current MP by half its maximum amount, but does not give a <a href="#npcs-at-0-hp-or-0-mp" class="term-link">Doom Stack</a>.</p>
+<h3 id="reading-npc-stat-blocks">Reading NPC Stat Blocks</h3>
+<ol>
+  <li>Creature name, size, and type</li>
+</ol>
+<ol>
+  <li><a href="#npcs" class="term-link">Challenge Level</a> and theme</li>
+</ol>
+<ol>
+  <li>Status Points</li>
+</ol>
+<ol>
+  <li>The Ranks and opposing modifiers of the creature's Attributes and Skills</li>
+</ol>
+<p>a.  The <strong>number</strong> next to each Attribute or Skill is the <strong>Rank</strong> > of that Attribute or Skill. The number in the parenthesis (\_) > is the opposing negative modifier the creature inflicts when > using that Skill to oppose a check.</p>
+<p>b.  If a Skill or Attribute has a (-0) in parenthesis, then it does > not inflict any negative modifiers when used to oppose a > check.</p>
+<ol>
+  <li>The creature's basic characteristics that include its vulnerabilities, immunities, resistances, Speeds, languages, and senses</li>
+</ol>
+<ol>
+  <li>The creature's special Traits that detail any passive features</li>
+</ol>
+<ol>
+  <li>A list of all the Standard actions, Quick actions, and Reactions the NPC can do outside their normal actions</li>
+</ol>
+<p>a.  The first number in an NPC's damage for an attack is considered > the base damage. All numbers and damage types listed after it > are considered additional damage.</p>
+<div class="note">An NPC with an attack that deals 16 Slash + 6 Fire damage has a base damage of 16 Slash. On a critical success, the 16 Slash is doubled to 32 Slash but the 6 Fire does not change.</div>
+
+<nav class="page-nav">
+<a href="diseases-and-curses.html">← Diseases & Curses</a>
+<a href="golden-rules.html">Golden Rules & Example of Play →</a>
+</nav>
+</main>
+<script src="site.js"></script>
+</body>
+</html>

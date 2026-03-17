@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Realms of Legacy — Rules Reference</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="topbar">
+  <button id="menu-btn" aria-label="Toggle navigation">
+    <span></span><span></span><span></span>
+  </button>
+  <a href="index.html" id="site-title">Realms of Legacy</a>
+  <form id="search-form" role="search">
+    <input id="search-input" type="search" placeholder="Search rules…" autocomplete="off" aria-label="Search">
+    <button id="search-btn" type="submit" aria-label="Search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+      </svg>
+    </button>
+  </form>
+</header>
+<nav id="sidenav">
+  <ul>
+    <li class="nav-group-label">How to Play</li>
+    <li><a href="the-dice.html">The Dice</a></li>
+<li><a href="dice-pool-and-checks.html">Dice Pool & Checks</a></li>
+<li><a href="degrees-and-dynamic.html">Degrees of Success & Dynamic Checks</a></li>
+<li><a href="invoking-and-opposing.html">Invoking, Opposing & Assisting</a></li>
+<li><a href="group-saves-pushing.html">Group Checks, Saves & Pushing</a></li>
+<li><a href="status-and-damage.html">Status Points & Damage</a></li>
+<li><a href="sorcery-and-spells.html">Sorcery & Spells</a></li>
+<li><a href="impairment-wounds-traumas.html">Impairment, Wounds & Traumas</a></li>
+<li><a href="wound-trauma-tables.html">Wound & Trauma Tables</a></li>
+<li><a href="recovery-and-resting.html">Recovery & Resting</a></li>
+<li><a href="tactical-combat.html">Tactical Combat</a></li>
+<li><a href="freeform-roleplay.html">Freeform Roleplay</a></li>
+<li><a href="veilstrider-conflict.html">Veilstrider Conflict</a></li>
+<li><a href="travel-and-exploration.html">Travel & Exploration</a></li>
+<li><a href="senses-and-movement.html">Senses & Movement</a></li>
+<li><a href="size-and-environment.html">Size & Environment</a></li>
+<li><a href="inventory.html">Inventory</a></li>
+<li><a href="conditions.html">Conditions</a></li>
+<li><a href="diseases-and-curses.html">Diseases & Curses</a></li>
+<li><a href="npcs.html">NPCs</a></li>
+<li><a href="golden-rules.html">Golden Rules & Example of Play</a></li>
+
+    <li class="nav-group-label">PC Creation</li>
+    <li><a href="terminology.html">Terminology</a></li>
+<li><a href="attributes-and-skills.html">Attributes & Skills Defined</a></li>
+<li><a href="substituting-skills.html">Substituting Skills</a></li>
+<li><a href="character-sheet.html">Player Character Sheet</a></li>
+<li><a href="character-creation.html">Character Creation Step-by-Step</a></li>
+<li><a href="example-character.html">Example Character</a></li>
+<li><a href="leveling-up.html">Leveling Up</a></li>
+
+    <li class="nav-group-label">Lineages</li>
+    <li><a href="lineages.html">Lineages — Overview</a></li>
+<li><a href="lineage-abysian.html">Lineage: Abysian</a></li>
+<li><a href="lineage-dryvorn.html">Lineage: Dryvorn</a></li>
+<li><a href="lineage-fueglins.html">Lineage: Fueglins</a></li>
+<li><a href="lineage-guodons.html">Lineage: Guodons</a></li>
+<li><a href="lineage-humans.html">Lineage: Humans</a></li>
+<li><a href="lineage-ocotos.html">Lineage: Ocotos</a></li>
+<li><a href="lineage-pridae.html">Lineage: Pridae</a></li>
+<li><a href="lineage-sylvaniks.html">Lineage: Sylvaniks</a></li>
+<li><a href="lineage-armorai.html">Lineage: Armorai</a></li>
+<li><a href="lineage-darkaen.html">Lineage: Darkaen</a></li>
+<li><a href="lineage-ozonian.html">Lineage: Ozonian</a></li>
+<li><a href="lineage-undead.html">Lineage: Undead</a></li>
+
+  </ul>
+</nav>
+<div id="nav-overlay"></div>
+<main id="content">
+<div class="home-hero">
+  <h1>Realms of Legacy</h1>
+  <p>Rules Reference</p>
+</div>
+<h3 style="margin:0 0 12px;font-size:1rem;text-transform:uppercase;letter-spacing:.06em;color:#888">How to Play</h3>
+<div class="sections-grid" style="margin-bottom:32px">
+<a class="section-card" href="the-dice.html"><span>The Dice</span></a>
+<a class="section-card" href="dice-pool-and-checks.html"><span>Dice Pool & Checks</span></a>
+<a class="section-card" href="degrees-and-dynamic.html"><span>Degrees of Success & Dynamic Checks</span></a>
+<a class="section-card" href="invoking-and-opposing.html"><span>Invoking, Opposing & Assisting</span></a>
+<a class="section-card" href="group-saves-pushing.html"><span>Group Checks, Saves & Pushing</span></a>
+<a class="section-card" href="status-and-damage.html"><span>Status Points & Damage</span></a>
+<a class="section-card" href="sorcery-and-spells.html"><span>Sorcery & Spells</span></a>
+<a class="section-card" href="impairment-wounds-traumas.html"><span>Impairment, Wounds & Traumas</span></a>
+<a class="section-card" href="wound-trauma-tables.html"><span>Wound & Trauma Tables</span></a>
+<a class="section-card" href="recovery-and-resting.html"><span>Recovery & Resting</span></a>
+<a class="section-card" href="tactical-combat.html"><span>Tactical Combat</span></a>
+<a class="section-card" href="freeform-roleplay.html"><span>Freeform Roleplay</span></a>
+<a class="section-card" href="veilstrider-conflict.html"><span>Veilstrider Conflict</span></a>
+<a class="section-card" href="travel-and-exploration.html"><span>Travel & Exploration</span></a>
+<a class="section-card" href="senses-and-movement.html"><span>Senses & Movement</span></a>
+<a class="section-card" href="size-and-environment.html"><span>Size & Environment</span></a>
+<a class="section-card" href="inventory.html"><span>Inventory</span></a>
+<a class="section-card" href="conditions.html"><span>Conditions</span></a>
+<a class="section-card" href="diseases-and-curses.html"><span>Diseases & Curses</span></a>
+<a class="section-card" href="npcs.html"><span>NPCs</span></a>
+<a class="section-card" href="golden-rules.html"><span>Golden Rules & Example of Play</span></a>
+</div>
+<h3 style="margin:0 0 12px;font-size:1rem;text-transform:uppercase;letter-spacing:.06em;color:#888">PC Creation</h3>
+<div class="sections-grid" style="margin-bottom:32px">
+<a class="section-card" href="terminology.html"><span>Terminology</span></a>
+<a class="section-card" href="attributes-and-skills.html"><span>Attributes & Skills Defined</span></a>
+<a class="section-card" href="substituting-skills.html"><span>Substituting Skills</span></a>
+<a class="section-card" href="character-sheet.html"><span>Player Character Sheet</span></a>
+<a class="section-card" href="character-creation.html"><span>Character Creation Step-by-Step</span></a>
+<a class="section-card" href="example-character.html"><span>Example Character</span></a>
+<a class="section-card" href="leveling-up.html"><span>Leveling Up</span></a>
+</div>
+<h3 style="margin:0 0 12px;font-size:1rem;text-transform:uppercase;letter-spacing:.06em;color:#888">Lineages</h3>
+<div class="sections-grid">
+<a class="section-card" href="lineages.html"><span>Lineages — Overview</span></a>
+<a class="section-card" href="lineage-abysian.html"><span>Lineage: Abysian</span></a>
+<a class="section-card" href="lineage-dryvorn.html"><span>Lineage: Dryvorn</span></a>
+<a class="section-card" href="lineage-fueglins.html"><span>Lineage: Fueglins</span></a>
+<a class="section-card" href="lineage-guodons.html"><span>Lineage: Guodons</span></a>
+<a class="section-card" href="lineage-humans.html"><span>Lineage: Humans</span></a>
+<a class="section-card" href="lineage-ocotos.html"><span>Lineage: Ocotos</span></a>
+<a class="section-card" href="lineage-pridae.html"><span>Lineage: Pridae</span></a>
+<a class="section-card" href="lineage-sylvaniks.html"><span>Lineage: Sylvaniks</span></a>
+<a class="section-card" href="lineage-armorai.html"><span>Lineage: Armorai</span></a>
+<a class="section-card" href="lineage-darkaen.html"><span>Lineage: Darkaen</span></a>
+<a class="section-card" href="lineage-ozonian.html"><span>Lineage: Ozonian</span></a>
+<a class="section-card" href="lineage-undead.html"><span>Lineage: Undead</span></a>
+</div>
+</main>
+<script src="site.js"></script>
+</body>
+</html>

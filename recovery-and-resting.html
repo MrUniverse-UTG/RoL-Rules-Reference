@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Recovery & Resting — Realms of Legacy</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<header id="topbar">
+  <button id="menu-btn" aria-label="Toggle navigation">
+    <span></span><span></span><span></span>
+  </button>
+  <a href="index.html" id="site-title">Realms of Legacy</a>
+  <form id="search-form" role="search">
+    <input id="search-input" type="search" placeholder="Search rules…" autocomplete="off" aria-label="Search">
+    <button id="search-btn" type="submit" aria-label="Search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+      </svg>
+    </button>
+  </form>
+</header>
+
+<nav id="sidenav">
+  <ul>
+    <li class="nav-group-label">How to Play</li>
+    <li><a href="the-dice.html">The Dice</a></li>
+<li><a href="dice-pool-and-checks.html">Dice Pool & Checks</a></li>
+<li><a href="degrees-and-dynamic.html">Degrees of Success & Dynamic Checks</a></li>
+<li><a href="invoking-and-opposing.html">Invoking, Opposing & Assisting</a></li>
+<li><a href="group-saves-pushing.html">Group Checks, Saves & Pushing</a></li>
+<li><a href="status-and-damage.html">Status Points & Damage</a></li>
+<li><a href="sorcery-and-spells.html">Sorcery & Spells</a></li>
+<li><a href="impairment-wounds-traumas.html">Impairment, Wounds & Traumas</a></li>
+<li><a href="wound-trauma-tables.html">Wound & Trauma Tables</a></li>
+<li><a href="recovery-and-resting.html">Recovery & Resting</a></li>
+<li><a href="tactical-combat.html">Tactical Combat</a></li>
+<li><a href="freeform-roleplay.html">Freeform Roleplay</a></li>
+<li><a href="veilstrider-conflict.html">Veilstrider Conflict</a></li>
+<li><a href="travel-and-exploration.html">Travel & Exploration</a></li>
+<li><a href="senses-and-movement.html">Senses & Movement</a></li>
+<li><a href="size-and-environment.html">Size & Environment</a></li>
+<li><a href="inventory.html">Inventory</a></li>
+<li><a href="conditions.html">Conditions</a></li>
+<li><a href="diseases-and-curses.html">Diseases & Curses</a></li>
+<li><a href="npcs.html">NPCs</a></li>
+<li><a href="golden-rules.html">Golden Rules & Example of Play</a></li>
+
+    <li class="nav-group-label">PC Creation</li>
+    <li><a href="terminology.html">Terminology</a></li>
+<li><a href="attributes-and-skills.html">Attributes & Skills Defined</a></li>
+<li><a href="substituting-skills.html">Substituting Skills</a></li>
+<li><a href="character-sheet.html">Player Character Sheet</a></li>
+<li><a href="character-creation.html">Character Creation Step-by-Step</a></li>
+<li><a href="example-character.html">Example Character</a></li>
+<li><a href="leveling-up.html">Leveling Up</a></li>
+
+    <li class="nav-group-label">Lineages</li>
+    <li><a href="lineages.html">Lineages — Overview</a></li>
+<li><a href="lineage-abysian.html">Lineage: Abysian</a></li>
+<li><a href="lineage-dryvorn.html">Lineage: Dryvorn</a></li>
+<li><a href="lineage-fueglins.html">Lineage: Fueglins</a></li>
+<li><a href="lineage-guodons.html">Lineage: Guodons</a></li>
+<li><a href="lineage-humans.html">Lineage: Humans</a></li>
+<li><a href="lineage-ocotos.html">Lineage: Ocotos</a></li>
+<li><a href="lineage-pridae.html">Lineage: Pridae</a></li>
+<li><a href="lineage-sylvaniks.html">Lineage: Sylvaniks</a></li>
+<li><a href="lineage-armorai.html">Lineage: Armorai</a></li>
+<li><a href="lineage-darkaen.html">Lineage: Darkaen</a></li>
+<li><a href="lineage-ozonian.html">Lineage: Ozonian</a></li>
+<li><a href="lineage-undead.html">Lineage: Undead</a></li>
+
+  </ul>
+</nav>
+<div id="nav-overlay"></div>
+
+<main id="content">
+<h2>Recovery & Resting</h2>
+<h3 id="recovery-dice">Recovery Dice</h3>
+<p>Each PC has a pool of dice they can use to replenish HP, MP, and <a href="sorcery-and-spells.html#sorcery-and-spells" class="term-link">Sorce Points</a>. When a PC expends a Recovery die, they roll a d6 and regain HP, MP, or <a href="sorcery-and-spells.html#sorcery-and-spells" class="term-link">Sorce Points</a> equal to the result. They can choose which Status gets replenished from the Recovery die before rolling. A PC has a maximum amount of <a href="#recovery-dice" class="term-link">Recovery dice</a> equal to their Level.</p>
+<h3 id="intermissions">Intermissions</h3>
+<p>An <strong>Intermission</strong> is a 5-minute respite during which creatures can perform quick, light activities: catching their breath, adjusting their armor, and consuming meals.</p>
+<ul>
+  <li>A PC may take as many Intermissions as they want.</li>
+</ul>
+<ul>
+  <li>If an NPC or PC's DP comes from an armor set they are wearing, they can replnish it completely during any <a href="#intermissions" class="term-link">Intermission</a>.</li>
+</ul>
+<ul>
+  <li>If a creature does any strenuous activity during an <a href="#intermissions" class="term-link">Intermission</a>, such as attacking another creature, they do not get the benefits of an <a href="#intermissions" class="term-link">Intermission</a>.</li>
+</ul>
+<ul>
+  <li>After finishing an <a href="#intermissions" class="term-link">Intermission</a>, a PC can expend any amount of <a href="#recovery-dice" class="term-link">Recovery dice</a> to recover HP, MP, or <a href="sorcery-and-spells.html#sorcery-and-spells" class="term-link">Sorce Points</a> equal to the result.</li>
+</ul>
+<ul>
+  <li>When an NPC finishes an <a href="#intermissions" class="term-link">Intermission</a>, they can Refresh, regaining up to a quarter of their max HP, MP, DP, and <a href="sorcery-and-spells.html#sorcery-and-spells" class="term-link">Sorce Points</a> (if they have any). Once an NPC has used Refresh twice, they cannot use it again until they finish a Light or <a href="#full-rest" class="term-link">Full Rest</a>.</li>
+</ul>
+<h3 id="light-rest">Light Rest</h3>
+<p>A <strong>Light</strong> <strong>Rest</strong> is an extended period of downtime, during which creatures perform little to no activity: sleeping, talking, eating, bathing, and other non-combat and non-travel activities.</p>
+<ul>
+  <li>The GM must determine if the PCs are in a safe enough location to perform a rest.</li>
+</ul>
+<ul>
+  <li>A <a href="#light-rest" class="term-link">Light Rest</a> takes 7 days to complete. If any combat or strenuous activity happens within those 7 days, the rest is interrupted and must be performed again.</li>
+</ul>
+<ul>
+  <li>All <a href="wound-trauma-tables.html#wound-table" class="term-link">Wounds</a> and <a href="wound-trauma-tables.html#trauma-table" class="term-link">Traumas</a> with a Recovery Time of <a href="#light-rest" class="term-link">Light Rest</a> are healed.</li>
+</ul>
+<ul>
+  <li>At the end of the <a href="#light-rest" class="term-link">Light Rest</a>, a creature replenishes all their <a href="#recovery-dice" class="term-link">Recovery dice</a>. They can then expend any amount of their <a href="#recovery-dice" class="term-link">Recovery dice</a> to recover HP, MP, or <a href="sorcery-and-spells.html#sorcery-and-spells" class="term-link">Sorce Points</a>.</li>
+</ul>
+<ul>
+  <li>A creature cannot benefit from another <a href="#light-rest" class="term-link">Light Rest</a> until at least 1 day has passed since their last rest.</li>
+</ul>
+<h3 id="full-rest">Full Rest</h3>
+<p>When creatures perform a <a href="#light-rest" class="term-link">Light Rest</a> in a <strong>Safe Haven,</strong> a location that provides plenty of resources (sleeping at a modest inn, staying as a guest in a castle, or residing in any other friendly home), their Rest is upgraded to a <strong>Full Rest</strong>.</p>
+<ul>
+  <li>The GM determines if the resting location is considered secure and full of enough resources to be considered a <a href="#full-rest" class="term-link">Safe Haven</a>.</li>
+</ul>
+<ul>
+  <li>All <a href="wound-trauma-tables.html#wound-table" class="term-link">Wounds</a> and <a href="wound-trauma-tables.html#trauma-table" class="term-link">Traumas</a> with a Recovery Time of <a href="#light-rest" class="term-link">Light Rest</a> and <a href="#full-rest" class="term-link">Full Rest</a> are healed.</li>
+</ul>
+<ul>
+  <li>All Diseases are cleansed.</li>
+</ul>
+<ul>
+  <li>All missing HP, MP, DP, <a href="sorcery-and-spells.html#sorcery-and-spells" class="term-link">Sorce Points</a>, and <a href="#recovery-dice" class="term-link">Recovery dice</a> are restored.</li>
+</ul>
+<ul>
+  <li>Any armor, shields, weapons, or other items that have been broken are repaired.</li>
+</ul>
+
+<nav class="page-nav">
+<a href="wound-trauma-tables.html">← Wound & Trauma Tables</a>
+<a href="tactical-combat.html">Tactical Combat →</a>
+</nav>
+</main>
+<script src="site.js"></script>
+</body>
+</html>

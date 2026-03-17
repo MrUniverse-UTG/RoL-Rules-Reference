@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sorcery & Spells — Realms of Legacy</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<header id="topbar">
+  <button id="menu-btn" aria-label="Toggle navigation">
+    <span></span><span></span><span></span>
+  </button>
+  <a href="index.html" id="site-title">Realms of Legacy</a>
+  <form id="search-form" role="search">
+    <input id="search-input" type="search" placeholder="Search rules…" autocomplete="off" aria-label="Search">
+    <button id="search-btn" type="submit" aria-label="Search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+      </svg>
+    </button>
+  </form>
+</header>
+
+<nav id="sidenav">
+  <ul>
+    <li class="nav-group-label">How to Play</li>
+    <li><a href="the-dice.html">The Dice</a></li>
+<li><a href="dice-pool-and-checks.html">Dice Pool & Checks</a></li>
+<li><a href="degrees-and-dynamic.html">Degrees of Success & Dynamic Checks</a></li>
+<li><a href="invoking-and-opposing.html">Invoking, Opposing & Assisting</a></li>
+<li><a href="group-saves-pushing.html">Group Checks, Saves & Pushing</a></li>
+<li><a href="status-and-damage.html">Status Points & Damage</a></li>
+<li><a href="sorcery-and-spells.html">Sorcery & Spells</a></li>
+<li><a href="impairment-wounds-traumas.html">Impairment, Wounds & Traumas</a></li>
+<li><a href="wound-trauma-tables.html">Wound & Trauma Tables</a></li>
+<li><a href="recovery-and-resting.html">Recovery & Resting</a></li>
+<li><a href="tactical-combat.html">Tactical Combat</a></li>
+<li><a href="freeform-roleplay.html">Freeform Roleplay</a></li>
+<li><a href="veilstrider-conflict.html">Veilstrider Conflict</a></li>
+<li><a href="travel-and-exploration.html">Travel & Exploration</a></li>
+<li><a href="senses-and-movement.html">Senses & Movement</a></li>
+<li><a href="size-and-environment.html">Size & Environment</a></li>
+<li><a href="inventory.html">Inventory</a></li>
+<li><a href="conditions.html">Conditions</a></li>
+<li><a href="diseases-and-curses.html">Diseases & Curses</a></li>
+<li><a href="npcs.html">NPCs</a></li>
+<li><a href="golden-rules.html">Golden Rules & Example of Play</a></li>
+
+    <li class="nav-group-label">PC Creation</li>
+    <li><a href="terminology.html">Terminology</a></li>
+<li><a href="attributes-and-skills.html">Attributes & Skills Defined</a></li>
+<li><a href="substituting-skills.html">Substituting Skills</a></li>
+<li><a href="character-sheet.html">Player Character Sheet</a></li>
+<li><a href="character-creation.html">Character Creation Step-by-Step</a></li>
+<li><a href="example-character.html">Example Character</a></li>
+<li><a href="leveling-up.html">Leveling Up</a></li>
+
+    <li class="nav-group-label">Lineages</li>
+    <li><a href="lineages.html">Lineages — Overview</a></li>
+<li><a href="lineage-abysian.html">Lineage: Abysian</a></li>
+<li><a href="lineage-dryvorn.html">Lineage: Dryvorn</a></li>
+<li><a href="lineage-fueglins.html">Lineage: Fueglins</a></li>
+<li><a href="lineage-guodons.html">Lineage: Guodons</a></li>
+<li><a href="lineage-humans.html">Lineage: Humans</a></li>
+<li><a href="lineage-ocotos.html">Lineage: Ocotos</a></li>
+<li><a href="lineage-pridae.html">Lineage: Pridae</a></li>
+<li><a href="lineage-sylvaniks.html">Lineage: Sylvaniks</a></li>
+<li><a href="lineage-armorai.html">Lineage: Armorai</a></li>
+<li><a href="lineage-darkaen.html">Lineage: Darkaen</a></li>
+<li><a href="lineage-ozonian.html">Lineage: Ozonian</a></li>
+<li><a href="lineage-undead.html">Lineage: Undead</a></li>
+
+  </ul>
+</nav>
+<div id="nav-overlay"></div>
+
+<main id="content">
+<h2>Sorcery & Spells</h2>
+<h3 id="sorcery-and-spells">Sorcery and Spells</h3>
+<p>All creatures and arcane things in <em>Realms of Legacy</em> are made of <strong>Sorce</strong>, the magical power that fuels the Veil. Creatures capable of using Sorce have <strong>Sorce Points</strong>, which allow them to cast Spells and perform abilities. <a href="#sorcery-and-spells" class="term-link">Sorce Points</a> cannot exceed a creature's max MP.</p>
+<p>Casting a Spell with an <strong>Arcane Foci,</strong> an enchanted piece of gear that Spellcasters wield to act as a conduit for their power, allows the creature to make a <strong>Spell check</strong>. If the creature does not have an <a href="#sorcery-and-spells" class="term-link">Arcane Foci</a>, they can still cast the Spell, but they cannot attempt to enhance its power.</p>
+<p>Every Spell hails from a specific <strong>Study of Sorcery</strong>. A creature's Rank in that Study determines their proficiency in casting Spells from that Study.</p>
+<p>Spells are assigned a magnitude from Rank 0 to 5. Rank 0 Spells do not cost any resources but require a check using the creature's <strong>Spellcasting Attribute.</strong> A creature's Spellcasting Attribute can be Wits or Empathy which is determined by their Class. Rank 1 and higher Spells may allow for Spell checks. Spell checks are not rolled to see if a creature succeeds at casting a Spell but to determine how powerful the Spell is.</p>
+<p><strong>To perform a Spell check</strong>, create a <a href="dice-pool-and-checks.html#dice-pool-modifiers" class="term-link">dice pool</a> based on the Spellcasting Attribute's Rank and the highest Rank the creature has obtained in the Spell's Study. Spells are expanded upon in Sorcery (page 184).</p>
+<p>height="3.7263888888888888in"}</p>
+<p><strong>Spell Check Degrees of Success</strong>:</p>
+<ul>
+  <li>No successes: Use the base Power Level of the Spell.</li>
+</ul>
+<ul>
+  <li>Success: Add 2 Power Levels to the Spell.</li>
+</ul>
+<ul>
+  <li>Critical Success: Add 6 Power Levels to the Spell.</li>
+</ul>
+<ul>
+  <li>Supercritical Success: Add 10 Power Levels to the Spell.</li>
+</ul>
+<ul>
+  <li>Some Spells have specific exceptions spelled out in their descriptions.</li>
+</ul>
+<h4 id="spell-check-step-by-step">Spell Check Step-by-Step</h4>
+<p><strong>Check your Stats</strong> First, determine the Spellcasting Attribute Rank and the Spell's Study (Talent) Rank.</p>
+<ol>
+  <li>The Rank with the higher value is how many Base dice are added to the <a href="dice-pool-and-checks.html#dice-pool-modifiers" class="term-link">dice pool</a>.</li>
+</ol>
+<ul>
+  <li>Let's assume your Spellcasting Attribute is Wits. If you have a Rank > 2 Wits and your Rank in that Spell's Study is 3, you start with 3 > Base dice.</li>
+</ul>
+<ol>
+  <li>If the Ranks of your Attribute and Study are equal, then you can use either Rank to determine how many Base dice your <a href="dice-pool-and-checks.html#dice-pool-modifiers" class="term-link">dice pool</a> starts with.</li>
+</ol>
+<ol>
+  <li>The lower Rank determines how many Base dice are transformed into Proficiency dice. If they are equal, all your dice become Proficiency dice.</li>
+</ol>
+<p><strong>APPLY MODIFIER(S):</strong> Apply any positive and negative modifiers to the check.</p>
+
+<nav class="page-nav">
+<a href="status-and-damage.html">← Status Points & Damage</a>
+<a href="impairment-wounds-traumas.html">Impairment, Wounds & Traumas →</a>
+</nav>
+</main>
+<script src="site.js"></script>
+</body>
+</html>

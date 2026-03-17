@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dice Pool & Checks — Realms of Legacy</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<header id="topbar">
+  <button id="menu-btn" aria-label="Toggle navigation">
+    <span></span><span></span><span></span>
+  </button>
+  <a href="index.html" id="site-title">Realms of Legacy</a>
+  <form id="search-form" role="search">
+    <input id="search-input" type="search" placeholder="Search rules…" autocomplete="off" aria-label="Search">
+    <button id="search-btn" type="submit" aria-label="Search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+      </svg>
+    </button>
+  </form>
+</header>
+
+<nav id="sidenav">
+  <ul>
+    <li class="nav-group-label">How to Play</li>
+    <li><a href="the-dice.html">The Dice</a></li>
+<li><a href="dice-pool-and-checks.html">Dice Pool & Checks</a></li>
+<li><a href="degrees-and-dynamic.html">Degrees of Success & Dynamic Checks</a></li>
+<li><a href="invoking-and-opposing.html">Invoking, Opposing & Assisting</a></li>
+<li><a href="group-saves-pushing.html">Group Checks, Saves & Pushing</a></li>
+<li><a href="status-and-damage.html">Status Points & Damage</a></li>
+<li><a href="sorcery-and-spells.html">Sorcery & Spells</a></li>
+<li><a href="impairment-wounds-traumas.html">Impairment, Wounds & Traumas</a></li>
+<li><a href="wound-trauma-tables.html">Wound & Trauma Tables</a></li>
+<li><a href="recovery-and-resting.html">Recovery & Resting</a></li>
+<li><a href="tactical-combat.html">Tactical Combat</a></li>
+<li><a href="freeform-roleplay.html">Freeform Roleplay</a></li>
+<li><a href="veilstrider-conflict.html">Veilstrider Conflict</a></li>
+<li><a href="travel-and-exploration.html">Travel & Exploration</a></li>
+<li><a href="senses-and-movement.html">Senses & Movement</a></li>
+<li><a href="size-and-environment.html">Size & Environment</a></li>
+<li><a href="inventory.html">Inventory</a></li>
+<li><a href="conditions.html">Conditions</a></li>
+<li><a href="diseases-and-curses.html">Diseases & Curses</a></li>
+<li><a href="npcs.html">NPCs</a></li>
+<li><a href="golden-rules.html">Golden Rules & Example of Play</a></li>
+
+    <li class="nav-group-label">PC Creation</li>
+    <li><a href="terminology.html">Terminology</a></li>
+<li><a href="attributes-and-skills.html">Attributes & Skills Defined</a></li>
+<li><a href="substituting-skills.html">Substituting Skills</a></li>
+<li><a href="character-sheet.html">Player Character Sheet</a></li>
+<li><a href="character-creation.html">Character Creation Step-by-Step</a></li>
+<li><a href="example-character.html">Example Character</a></li>
+<li><a href="leveling-up.html">Leveling Up</a></li>
+
+    <li class="nav-group-label">Lineages</li>
+    <li><a href="lineages.html">Lineages — Overview</a></li>
+<li><a href="lineage-abysian.html">Lineage: Abysian</a></li>
+<li><a href="lineage-dryvorn.html">Lineage: Dryvorn</a></li>
+<li><a href="lineage-fueglins.html">Lineage: Fueglins</a></li>
+<li><a href="lineage-guodons.html">Lineage: Guodons</a></li>
+<li><a href="lineage-humans.html">Lineage: Humans</a></li>
+<li><a href="lineage-ocotos.html">Lineage: Ocotos</a></li>
+<li><a href="lineage-pridae.html">Lineage: Pridae</a></li>
+<li><a href="lineage-sylvaniks.html">Lineage: Sylvaniks</a></li>
+<li><a href="lineage-armorai.html">Lineage: Armorai</a></li>
+<li><a href="lineage-darkaen.html">Lineage: Darkaen</a></li>
+<li><a href="lineage-ozonian.html">Lineage: Ozonian</a></li>
+<li><a href="lineage-undead.html">Lineage: Undead</a></li>
+
+  </ul>
+</nav>
+<div id="nav-overlay"></div>
+
+<main id="content">
+<h2>Dice Pool & Checks</h2>
+<h3 id="dice-pool-modifiers">Dice Pool Modifiers</h3>
+<p><strong>Positive modifiers</strong>, represented by a (+) next to a number, add Base dice to the <a href="#dice-pool-modifiers" class="term-link">dice pool</a>. The number of Base dice added is indicated by the number next to the (+). Some abilities and actions grant special positive modifiers that provide Proficiency dice instead of Base dice. You can't have more than six positive modifiers at once (+6).</p>
+<p><strong>Negative modifiers</strong>, represented by a (-) next to a number, remove dice from the <a href="#dice-pool-modifiers" class="term-link">dice pool</a>. A single negative modifier can take away any die, including Proficiency dice. The player chooses which to remove, but they must remove an amount equal to the negative modifier.</p>
+<p>If the negative modifier would fully deplete a player's <a href="#dice-pool-modifiers" class="term-link">dice pool</a>, they must use only one Base die to attempt the check. You can't have more than six negative modifiers at once (-6).</p>
+<p>When multiple modifiers from different sources are in play, apply the positive modifiers before the negative modifiers.</p>
+<div class="note">For common success rates of different dice pools, see the Chance of Success table on page 246, which lists the probabilities for commonly used dice pools.</div>
+<div class="note">### <a href="#skill-check-step-by-step" class="term-link">Skill Check</a> Step-by-Step To understand how to construct a <a href="#dice-pool-modifiers" class="term-link">dice pool</a> for a <a href="#skill-check-step-by-step" class="term-link">Skill check</a>, follow these guidelines: <strong>CHECK YOUR STATS:</strong> First, determine what Skill applies and its associated Attribute. Then, check the Skill's Rank and the Attribute's Rank. 1)  <strong>Which Rank has the highest value?</strong> Add that many Base dice to the <a href="#dice-pool-modifiers" class="term-link">dice pool</a>. a.  If your Brawl is Rank 2 and your Strength is Rank 3, add three Base dice to your <a href="#dice-pool-modifiers" class="term-link">dice pool</a>. b.  If the Skill and Attribute Ranks are both zero, you must use only one Base die for the check. 2)  <strong>Which Rank has the lowest value?</strong> Transform that many Base dice into Proficiency dice.</div>
+<p>If the Skill and Attribute Ranks are equal and greater than zero, then you get an amount of Proficiency Dice equal to the Rank of either one.</p>
+<div class="note">3)  <strong>APPLY MODIFIER(S):</strong> After determining your <a href="#dice-pool-modifiers" class="term-link">dice pool</a> for a check, apply any positive modifiers first, adding the indicated number of Base dice to your <a href="#dice-pool-modifiers" class="term-link">dice pool</a>. Then address the negative modifiers, removing the indicated number of dice (starting with the Base dice and then Proficiency) from your <a href="#dice-pool-modifiers" class="term-link">dice pool</a>.</div>
+<p>Fabrizio's <a href="#dice-pool-modifiers" class="term-link">dice pool</a> starts with three Base dice (from his Rank 3 Strength). He has Rank 2 Brawl, allowing him to transform two Base dice into Proficiency dice. He now has a pool of 1d6 and 2d8.</p>
+
+<nav class="page-nav">
+<a href="the-dice.html">← The Dice</a>
+<a href="degrees-and-dynamic.html">Degrees of Success & Dynamic Checks →</a>
+</nav>
+</main>
+<script src="site.js"></script>
+</body>
+</html>
